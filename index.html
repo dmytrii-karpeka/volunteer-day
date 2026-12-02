@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лототрон волонтерства — УВС</title>
+<meta name="description" content="5 грудня — Міжнародний день волонтера. Крутіть лототрон і дізнайтеся, який напрям волонтерства вам обрати.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  @font-face { font-family: "NAMU1850"; src: url("assets/NAMU-1850.ttf") format("truetype"); font-display: swap; }
+  :root {
+    --blue: #3950F4; --sky: #6394F2; --yellow: #FDDA24; --black: #000; --white: #fff;
+    --pink: #FFBAB9; --navy: #283593;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--blue); color: var(--white);
+    font-family: "Montserrat", system-ui, sans-serif; font-weight: 500;
+    min-height: 100vh; overflow-x: hidden;
+  }
+  .tile { position: fixed; width: clamp(90px, 13vw, 180px); pointer-events: none; z-index: 0; }
+  .tile-tl { top: 0; right: 0; }
+  .tile-bl { bottom: 0; left: 0; }
+  .tile-br { bottom: 0; right: 0; }
+  header { position: relative; z-index: 2; padding: 24px clamp(16px, 4vw, 48px) 0; }
+  header img { height: clamp(36px, 5vw, 52px); display: block; }
+  main {
+    position: relative; z-index: 1; max-width: 1100px; margin: 0 auto;
+    padding: 16px clamp(16px, 4vw, 48px) 48px; text-align: center;
+  }
+  h1 {
+    font-family: "NAMU1850", "Montserrat", sans-serif; font-weight: 400;
+    font-size: clamp(34px, 5.6vw, 72px); line-height: 1.05; margin: 12px 0 14px; letter-spacing: .01em;
+  }
+  h1 .date { color: var(--yellow); white-space: nowrap; }
+  .lead { font-size: clamp(18px, 2.2vw, 26px); font-weight: 600; margin: 0 0 6px; }
+  .hint { font-size: clamp(15px, 1.6vw, 18px); opacity: .9; margin: 0; }
+
+  .stage {
+    position: relative; display: flex; align-items: flex-end; justify-content: center;
+    gap: 0; margin: 24px auto 8px; max-width: 860px;
+  }
+  .mascot {
+    position: relative; width: clamp(140px, min(22vw, 34vh), 250px); flex: 0 0 auto;
+    margin-right: clamp(-40px, -3vw, -10px); z-index: 2; transform-origin: 50% 100%;
+  }
+  /* Маскот-наліпка: кадри-пози з одного персонажа; «режисер» у JS перемикає сценки.
+     CSS додає «життя» між кадрами: пружне дихання й стрибки, як у Жужі */
+  .mascot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .mascot-frame { position: relative; transform-origin: 50% 88%; animation: breathe 2.8s ease-in-out infinite; }
+  .mascot-img { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 0 rgba(0,0,0,.18));
+    transform: translate(var(--mx, 0%), var(--my, 0%)); transition: transform .25s ease-out, opacity .18s ease-out; }
+  .mascot-img.layer-b { position: absolute; left: 0; top: 0; opacity: 0; }
+  .mascot-img.layer-b.on { opacity: 1; }
+  .mascot-img.layer-a.off { opacity: 0; }
+  @keyframes breathe { 0%,100% { transform: scale(1, 1); } 50% { transform: scale(1.025, .975); } }
+  .mascot.bounce .mascot-frame { animation: bounce .5s cubic-bezier(.3,1.6,.5,1); }
+  @keyframes bounce { 0% { transform: scale(1.12, .86); } 45% { transform: translateY(-22px) scale(.94, 1.08); } 100% { transform: none; } }
+  .mascot.tug .mascot-frame { animation: tug .3s ease-in-out 3; }
+  .mascot.wave .mascot-frame { animation: wave .7s ease-in-out 3; }
+  @keyframes wave { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-5deg); } }
+  .mascot.sway .mascot-frame { animation: sway 1.4s ease-in-out 2; }
+  @keyframes sway { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-4deg) translateX(-2%); } 75% { transform: rotate(4deg) translateX(2%); } }
+  @keyframes tug { 50% { transform: translate(4%, 6%) rotate(5deg) scale(1.04, .95); } }
+  .mascot:focus-visible { outline: 4px solid var(--yellow); outline-offset: 4px; }
+
+  .drum-wrap { position: relative; width: min(560px, 68vw, 56vh); min-width: 300px; flex: 0 0 auto; }
+  canvas { width: 100%; height: auto; display: block; }
+
+  .btn {
+    font-family: "Montserrat", sans-serif; font-weight: 700; cursor: pointer; border: 0;
+    border-radius: 0; transition: transform .12s ease, box-shadow .12s ease;
+  }
+  .btn:focus-visible { outline: 4px solid var(--white); outline-offset: 4px; }
+  .spin {
+    background: var(--yellow); color: var(--black); font-size: clamp(22px, 2.6vw, 30px);
+    padding: 18px 64px; margin-top: 18px; box-shadow: 0 6px 0 var(--black);
+  }
+  .spin:hover { transform: translateY(-2px); box-shadow: 0 8px 0 var(--black); }
+  .spin:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--black); }
+  .spin:disabled { opacity: .6; cursor: default; transform: none; box-shadow: 0 6px 0 var(--black); }
+
+  /* Екран результату */
+  .result {
+    position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center;
+    padding: 16px; background: rgba(0, 0, 0, .45); opacity: 0; pointer-events: none; transition: opacity .25s;
+  }
+  .result.open { opacity: 1; pointer-events: auto; }
+  .card {
+    position: relative; background: var(--white); color: var(--black); width: min(560px, 100%);
+    border-radius: 0; padding: 40px clamp(20px, 5vw, 44px) 32px; text-align: center;
+    transform: translateY(20px) scale(.96); transition: transform .3s cubic-bezier(.2,1.4,.4,1);
+  }
+  .result.open .card { transform: none; }
+  .ball-big {
+    width: 84px; height: 84px; border-radius: 50%; margin: -82px auto 18px;
+    border: 5px solid var(--white); box-shadow: inset -10px -10px 0 rgba(0,0,0,.12);
+  }
+  .ball-big { display: flex; align-items: center; justify-content: center; }
+  .ball-icon { width: 58px; height: 58px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .ball-icon img { width: 36px; height: 36px; }
+  .card .label { font-size: 15px; font-weight: 600; color: var(--blue); margin: 0 0 6px; }
+  .card h2 {
+    font-family: "NAMU1850", "Montserrat", sans-serif; font-weight: 400;
+    font-size: clamp(30px, 4.4vw, 42px); line-height: 1.08; margin: 0 0 14px; color: var(--blue);
+  }
+  .card p.desc { font-size: 18px; line-height: 1.45; margin: 0 0 26px; }
+  .actions { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+  .go {
+    display: inline-block; text-decoration: none; background: var(--blue); color: var(--white);
+    font-size: 18px; padding: 16px 32px; width: 100%; max-width: 420px;
+  }
+  .go:hover { background: var(--navy); }
+  .again { background: transparent; color: var(--blue); font-size: 17px; padding: 12px 24px; border: 3px solid var(--blue); }
+  .again:hover { background: rgba(57,80,244,.08); }
+  .close {
+    position: absolute; top: 0; right: 0; width: 52px; height: 52px; border: 0; border-radius: 0;
+    background: var(--blue); color: var(--white); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .close:hover { background: var(--black); }
+  .close:focus-visible { outline: 4px solid var(--yellow); outline-offset: 2px; }
+
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  @media (max-width: 640px) {
+    .stage { justify-content: flex-end; }
+    .mascot { position: absolute; left: -6px; bottom: 0; width: 34vw; margin: 0; }
+    .drum-wrap { width: 78vw; min-width: 0; margin-right: -8px; }
+    .tile-bl { display: none; }
+    .spin { width: 100%; padding: 18px 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mascot-frame, .mascot.bounce .mascot-frame, .mascot.tug .mascot-frame, .mascot.wave .mascot-frame, .mascot.sway .mascot-frame { animation: none !important; }
+    .mascot-img { transition: none; }
+    .card, .result { transition: none; }
+  }
+
+  /* ---------- Сторіс-інтро перед лототроном ---------- */
+  .intro { position: fixed; inset: 0; z-index: 30; display: flex; align-items: center; justify-content: center;
+    background: rgba(20, 28, 120, .55); backdrop-filter: blur(6px); transition: opacity .5s ease; }
+  .intro[hidden] { display: none; }
+  .intro.leaving { opacity: 0; pointer-events: none; }
+  .intro.leaving .intro-card { transform: scale(.82) translateY(6%); }
+  .intro-card:focus { outline: none; }
+  .intro-card { position: relative; overflow: hidden; background: var(--blue); color: var(--white);
+    width: min(100vw, 56.25vh); height: min(100vh, 177.78vw); transition: transform .6s cubic-bezier(.5,0,.3,1);
+    box-shadow: 0 20px 60px rgba(0,0,0,.35); user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+  @media (max-width: 600px) { .intro-card { width: 100vw; height: 100vh; height: 100dvh; box-shadow: none; } }
+  .intro-bars { position: absolute; top: 14px; left: 14px; right: 14px; display: flex; gap: 6px; z-index: 5; }
+  .intro-bar { flex: 1; height: 4px; background: rgba(255,255,255,.35); overflow: hidden; }
+  .intro-bar i { display: block; height: 100%; width: 0; background: var(--white); }
+  .intro-top { position: absolute; top: 30px; left: 14px; right: 14px; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
+  .intro-top img { height: 26px; }
+  .intro-skip { background: none; border: 0; color: var(--white); font: 600 15px "Montserrat", sans-serif; padding: 10px 4px; cursor: pointer; opacity: .9; }
+  .intro-skip:focus-visible, .intro-go:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+  .intro-tap { position: absolute; top: 70px; bottom: 0; z-index: 3; background: none; border: 0; cursor: pointer; }
+  .intro-tap.prev { left: 0; width: 32%; } .intro-tap.next { right: 0; width: 68%; }
+
+  .intro-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .45s ease; pointer-events: none; }
+  .intro-slide.on { opacity: 1; }
+  .intro-slide.on .intro-go { pointer-events: auto; }
+  .intro-text { position: absolute; left: 7%; right: 7%; top: 15%; z-index: 4; font-family: "NAMU1850", "Montserrat", sans-serif;
+    font-size: calc(var(--cw, 390px) * .078); line-height: 1.18; text-align: left; }
+  .intro-text span { display: inline; padding: .04em .2em 0; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .intro-text .l2 { margin-left: 1.1em; display: inline-block; }                     /* «сходинки» з брендбука */
+  .intro-text .hl { background: var(--yellow); color: var(--black); } /* плашка — лише прямі кути */
+  .intro-text .date { display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: .5em; background: var(--white); color: var(--blue); margin-bottom: .4em; }
+  .intro-text > span { display: inline-block; opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .5s ease; }
+  .intro-slide.on .intro-text > * { opacity: 1; transform: none; }
+  .intro-slide.on .intro-text > :nth-child(2) { transition-delay: .15s; }
+  .intro-slide.on .intro-text > :nth-child(3) { transition-delay: .3s; }
+
+  .intro-mascot { position: absolute; left: 50%; bottom: 7%; width: 62%; transform: translateX(-50%); z-index: 3; }
+  .intro-mascot img { width: 100%; display: block; filter: drop-shadow(0 8px 0 rgba(0,0,0,.18)); }
+  .intro-slide.on .intro-mascot img { animation: introPop .7s cubic-bezier(.3,1.6,.5,1) both, introBreathe 2.8s ease-in-out .7s infinite; }
+  @keyframes introPop { from { transform: translateY(30%) scale(.8); opacity: 0; } to { transform: none; opacity: 1; } }
+  @keyframes introBreathe { 50% { transform: scale(1.025, .975); } }
+
+  .intro-tile { position: absolute; width: 30%; opacity: .95; z-index: 1; animation: introDrift 7s ease-in-out infinite alternate; }
+  @keyframes introDrift { to { transform: translate(-4%, 5%) rotate(3deg); } }
+  .intro-ball { position: absolute; width: 13%; aspect-ratio: 1; border-radius: 50%; z-index: 2;
+    display: flex; align-items: center; justify-content: center; box-shadow: inset -6px -6px 0 rgba(0,0,0,.12); }
+  .intro-ball b { width: 64%; aspect-ratio: 1; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .intro-ball img { width: 70%; }
+  .intro-slide.on .rain .intro-ball { animation: introFall 3.6s cubic-bezier(.35,0,.6,1) both; }
+  @keyframes introFall { from { transform: translateY(-140%) rotate(-40deg); } 70% { transform: translateY(var(--land, 0)) rotate(10deg); } 85% { transform: translateY(calc(var(--land, 0) - 6%)); } to { transform: translateY(var(--land, 0)); } }
+  .orbit { position: absolute; left: 50%; bottom: 26%; width: 0; height: 0; z-index: 2; }
+  .orbit .intro-ball { width: calc(var(--cw) * .12); margin: calc(var(--cw) * -.06); }
+  .intro-slide.on .orbit { animation: introSpin 9s linear infinite; }
+  @keyframes introSpin { to { transform: rotate(360deg); } }
+  .intro-slide.on .orbit .intro-ball { animation: introSpin 9s linear infinite reverse; }
+
+  .intro-go { position: absolute; left: 7%; right: 7%; bottom: 6%; z-index: 6; background: var(--yellow); color: var(--black);
+    border: 0; font: 700 22px "Montserrat", sans-serif; padding: 18px; cursor: pointer; box-shadow: 0 6px 0 var(--black); }
+  .intro-go:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--black); }
+  .intro-slide.last .intro-mascot { bottom: 18%; width: 54%; }
+  .intro-lever { position: absolute; right: 13%; bottom: 31%; width: 4.5%; height: 22%; background: var(--black); z-index: 2; transform-origin: 50% 100%; }
+  .intro-lever::before { content: ""; position: absolute; left: 50%; top: -6%; width: 340%; aspect-ratio: 1; transform: translate(-50%, -50%);
+    border-radius: 50%; background: var(--yellow); border: 4px solid var(--black); }
+  .intro-lever::after { content: ""; position: absolute; left: 50%; bottom: -12%; width: 600%; height: 18%; transform: translateX(-50%); background: var(--sky); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .intro-slide, .intro-text > *, .intro-card, .intro { transition: none !important; }
+    .intro-slide.on .intro-mascot img, .intro-tile, .intro-slide.on .rain .intro-ball, .intro-slide.on .orbit, .intro-slide.on .orbit .intro-ball { animation: none !important; }
+  }
+</style>
+</head>
+<body>
+  <img class="tile tile-tl" src="assets/Group 502.svg" alt="">
+  <img class="tile tile-bl" src="assets/Group 599.svg" alt="">
+  <img class="tile tile-br" src="assets/Group 591.svg" alt="">
+
+  <header>
+    <img src="assets/logo-white.png" alt="Українська волонтерська служба">
+  </header>
+
+  <main>
+    <h1><span class="date">5 грудня</span> — Міжнародний день волонтера</h1>
+    <p class="lead">Дізнайтеся, який напрям волонтерства вам обрати!</p>
+    <p class="hint">Натисніть «Крутити» і отримайте випадкову можливість.</p>
+
+    <div class="stage" id="stage">
+      <div class="mascot" id="mascot" role="button" tabindex="0" aria-label="Сердечко-маскот: торкніться">
+        <div class="mascot-frame"><img class="mascot-img layer-a" id="mascot-img" src="assets/mascot/idle-01.webp?v=4" alt="" width="800" height="800"><img class="mascot-img layer-b" src="assets/mascot/idle-01.webp?v=4" alt="" width="800" height="800"></div>
+      </div>
+      <div class="drum-wrap">
+        <canvas id="drum" width="600" height="660" role="img" aria-label="Лототрон із різнокольоровими кульками"></canvas>
+      </div>
+    </div>
+
+    <button class="btn spin" id="spin" type="button">Крутити</button>
+    <p class="sr" aria-live="polite" id="status"></p>
+  </main>
+
+  <div class="result" id="result" role="dialog" aria-modal="true" aria-labelledby="r-title" aria-hidden="true">
+    <div class="card">
+      <button class="close" id="r-close" type="button" aria-label="Закрити">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg>
+      </button>
+      <div class="ball-big" id="r-ball"><span class="ball-icon"><img id="r-icon" src="" alt=""></span></div>
+      <p class="label">Ваш напрям волонтерства</p>
+      <h2 id="r-title"></h2>
+      <p class="desc" id="r-desc"></p>
+      <div class="actions">
+        <a class="btn go" id="r-go" href="https://platforma.volunteer.country" target="_blank" rel="noopener">Знайти можливості на Волонтерській Платформі</a>
+        <button class="btn again" id="r-again" type="button">Спробувати ще раз</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Сторіс-інтро: 4 кадри перед лототроном; показується лише першого разу -->
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Вступ до Дня волонтера" hidden>
+    <div class="intro-card" id="intro-card" tabindex="-1">
+      <div class="intro-bars" aria-hidden="true"><div class="intro-bar"><i></i></div><div class="intro-bar"><i></i></div><div class="intro-bar"><i></i></div><div class="intro-bar"><i></i></div></div>
+      <div class="intro-top"><img src="assets/logo-white.png" alt="Українська волонтерська служба"><button class="intro-skip" id="intro-skip" type="button">Пропустити</button></div>
+
+      <section class="intro-slide" aria-label="Кадр 1 з 4">
+        <img class="intro-tile" src="assets/Group 502.svg" alt="" style="right:-8%; top:47%; width:26%">
+        <img class="intro-tile" src="assets/Group 599.svg" alt="" style="left:-8%; bottom:-3%; animation-delay:-3s">
+        <img class="intro-tile" src="assets/Group 591.svg" alt="" style="right:-4%; bottom:4%; width:24%; animation-delay:-5s">
+        <p class="intro-text"><span class="date">5 грудня</span><br><span>Сьогодні день тих,</span><br><span class="l2 hl">хто не проходить</span><br><span class="l2 hl" style="margin-left:2.2em">повз</span></p>
+        <div class="intro-mascot"><img src="assets/mascot/idle-08.webp?v=4" alt="Маскот-сердечко махає рукою"></div>
+      </section>
+
+      <section class="intro-slide" aria-label="Кадр 2 з 4">
+        <p class="intro-text"><span>Допомагати можна</span><br><span class="l2 hl">по-різному</span></p>
+        <div class="rain" id="intro-rain"></div>
+        <div class="intro-mascot" style="width:52%"><img src="assets/mascot/watch-01.webp?v=4" alt="Маскот дивиться на кульки з напрямами волонтерства"></div>
+      </section>
+
+      <section class="intro-slide" aria-label="Кадр 3 з 4">
+        <p class="intro-text"><span>Не знаєте,</span><br><span class="l2 hl">з чого почати?</span></p>
+        <div class="orbit" id="intro-orbit"></div>
+        <div class="intro-mascot" style="width:52%"><img src="assets/mascot/idle-11.webp?v=4" alt="Маскот задумливо чухає маківку"></div>
+      </section>
+
+      <section class="intro-slide last" aria-label="Кадр 4 з 4">
+        <p class="intro-text"><span>Довіртеся</span><br><span class="l2 hl">випадку</span></p>
+        <div class="intro-lever" aria-hidden="true"></div>
+        <div class="intro-mascot"><img src="assets/mascot/lever-02.webp?v=4" alt="Маскот тягнеться до важеля лототрона"></div>
+        <button class="intro-go" id="intro-go" type="button">Крутити</button>
+      </section>
+
+      <button class="intro-tap prev" type="button" aria-label="Попередній кадр"></button>
+      <button class="intro-tap next" type="button" aria-label="Наступний кадр"></button>
+    </div>
+  </div>
+
+<script>
+// Тексти — з ТЗ. Виправлено два місця: «Діліться знаннями» (було «Діліться зі знаннями»)
+// і «обмінюйтеся досвідом» (було «обмінюйся» — ми комунікуємо на «ви»).
+const DIRECTIONS = [
+  ["Допомога захисникам", "Долучайтеся до ініціатив на підтримку захисників та захисниць, які боронять Україну."],
+  ["Регулярне волонтерство", "Знайдіть волонтерську справу, якій зможете приділяти час і сили на постійній основі."],
+  ["Онлайн волонтерство", "Допомагайте дистанційно: створюйте дизайни, перекладайте тексти, консультуйте або підтримуйте команди онлайн."],
+  ["Соціальне волонтерство", "Підтримуйте людей, які опинилися у складних життєвих обставинах, і долучайтеся до соціальних ініціатив."],
+  ["Відбудова", "Долучайтеся до відновлення українських громад, просторів та інфраструктури."],
+  ["Освіта та наука", "Діліться знаннями, допомагайте навчатися та долучайтеся до освітніх ініціатив."],
+  ["Спортивне волонтерство", "Допомагайте організовувати спортивні події та популяризувати активний спосіб життя."],
+  ["Психологічна допомога", "Підтримуйте людей у складні моменти, допомагайте їм відчувати опору та не залишатися наодинці зі своїми переживаннями."],
+  ["Культура та мистецтво", "Долучайтеся до культурних подій, творчих проєктів і ініціатив, що роблять мистецтво доступнішим."],
+  ["Екологія", "Дбайте про довкілля: долучайтеся до прибирань, озеленення та екологічних ініціатив."],
+  ["Зоозахист", "Допомагайте тваринам знаходити дім, отримувати необхідний догляд і турботу."],
+  ["Переклади та журналістика", "Допомагайте поширювати важливу інформацію через тексти, переклади, історії та медіаматеріали."],
+  ["Міжнародне волонтерство", "Долучайтеся до міжнародних ініціатив, обмінюйтеся досвідом і представляйте українське волонтерство за кордоном."],
+  ["Медичне волонтерство", "Допомагайте медичним закладам, пацієнтам і медичним ініціативам у межах своїх знань та можливостей."],
+  ["Правозахист", "Захищайте права людей, поширюйте правову обізнаність і підтримуйте тих, хто потребує правової допомоги."],
+];
+// Іконки типів волонтерства з адмінки Платформи (Теги → Типи волонтерства); спортивну домальовано — в адмінці її немає
+const ICONS = ["dopomoga-zaxisnikam.png", "reguliarne-volonterstvo.svg", "onlain-volonterstvo.svg", "socialne-volonterstvo.svg",
+  "vidbudova.svg", "osvita-ta-nauka.svg", "sportivne-volonterstvo.svg", "psixologicna-dopomoga.svg", "kultura-ta-mistectvo.svg",
+  "ekologiia.svg", "zoozaxist.png", "perekladi-ta-zurnalistika.png", "miznarodne-volonterstvo.svg", "medychne-volonterstvo.png", "pravozaxist.svg"]
+  .map(f => "assets/icons/" + f);
+const ICON_IMG = ICONS.map(src => { const i = new Image(); i.src = src; return i; });
+const COLORS = ["#FDDA24", "#6394F2", "#FFFFFF", "#FFBAB9", "#000000"];
+
+const canvas = document.getElementById("drum");
+const ctx = canvas.getContext("2d");
+const W = 600, H = 660;
+const CX = 300, CY = 228, R = 178, BR = 20;          // барабан і кулька
+const EXIT = { x: CX, y: CY + R };                   // кулька виходить знизу, через шийку
+const TRAY = { x: CX, y: 590 };                      // лоток в арці підставки
+const BASE_Y = 410;                                  // верх підставки
+const SPARKS = [[40, 70, 1], [560, 110, .8], [520, 330, .6], [70, 300, .7], [585, 520, .9], [20, 560, .6]];
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function fitCanvas() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+  canvas.width = W * dpr; canvas.height = H * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+fitCanvas(); addEventListener("resize", fitCanvas);
+
+const balls = DIRECTIONS.map((d, i) => {
+  const a = Math.random() * Math.PI * 2, rr = Math.random() * (R - BR * 2);
+  return { i, x: CX + Math.cos(a) * rr, y: CY + R * .45 + Math.random() * 30, vx: 0, vy: 0, color: COLORS[i % COLORS.length], state: "in" };
+});
+
+let angle = 0, omega = 0, spinT = -1, chosen = null, lastChosen = -1, tween = null, busy = false;
+const SPIN_TIME = 3.2;
+
+function physics(dt) {
+  const g = 1500;
+  for (const b of balls) {
+    if (b.state !== "in") continue;
+    b.vy += g * dt; b.x += b.vx * dt; b.y += b.vy * dt;
+    const dx = b.x - CX, dy = b.y - CY, d = Math.hypot(dx, dy) || 1;
+    if (d > R - BR) {
+      const nx = dx / d, ny = dy / d, tx = -ny, ty = nx;
+      b.x = CX + nx * (R - BR); b.y = CY + ny * (R - BR);
+      let vn = b.vx * nx + b.vy * ny, vt = b.vx * tx + b.vy * ty;
+      if (vn > 0) vn = -vn * 0.55;
+      vt += (omega * R - vt) * 0.18;
+      b.vx = vn * nx + vt * tx; b.vy = vn * ny + vt * ty;
+    }
+    if (Math.abs(omega) > 2) { b.vx += (Math.random() - .5) * 90; b.vy += (Math.random() - .5) * 90; }
+  }
+  for (let a = 0; a < balls.length; a++) for (let c = a + 1; c < balls.length; c++) {
+    const p = balls[a], q = balls[c];
+    if (p.state !== "in" || q.state !== "in") continue;
+    const dx = q.x - p.x, dy = q.y - p.y, d = Math.hypot(dx, dy);
+    if (d > 0 && d < BR * 2) {
+      const nx = dx / d, ny = dy / d, o = (BR * 2 - d) / 2;
+      p.x -= nx * o; p.y -= ny * o; q.x += nx * o; q.y += ny * o;
+      const rel = (q.vx - p.vx) * nx + (q.vy - p.vy) * ny;
+      if (rel < 0) { const j = -rel * 0.9; p.vx -= j * nx; p.vy -= j * ny; q.vx += j * nx; q.vy += j * ny; }
+    }
+  }
+}
+
+function drawBall(x, y, color, glow, icon) {
+  if (glow) { ctx.beginPath(); ctx.arc(x, y, BR + 9, 0, Math.PI * 2); ctx.fillStyle = "rgba(253,218,36,.45)"; ctx.fill(); }
+  ctx.beginPath(); ctx.arc(x, y, BR, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill();
+  ctx.lineWidth = 3; ctx.strokeStyle = color === "#000000" ? "#fff" : "#000"; ctx.stroke();
+  ctx.beginPath(); ctx.arc(x - BR * .35, y - BR * .35, BR * .28, 0, Math.PI * 2);
+  ctx.fillStyle = color === "#FFFFFF" ? "rgba(99,148,242,.35)" : "rgba(255,255,255,.55)"; ctx.fill();
+  if (icon && icon.complete && icon.naturalWidth) {          // кулька випала — видно, що в ній
+    ctx.beginPath(); ctx.arc(x, y, BR * .78, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
+    const s = BR * 1.1; ctx.drawImage(icon, x - s / 2, y - s / 2, s, s);
+  }
+}
+
+/* ---------- Барабан у стилі конструктора УВС (концепт згенеровано в ChatGPT, перемальовано в код) ---------- */
+const Y = "#FDDA24", SKY = "#6394F2", BLUE = "#3C50F5", K = "#000", WH = "#FFFFFF", PINK = "#FFBAB9";
+
+function rect(x, y, w, h, c) { ctx.fillStyle = c; ctx.fillRect(x, y, w, h); }
+function quarter(x, y, s, c, corner) {             // чверть кола в квадраті s×s, центр у куті
+  const cx = corner.includes("r") ? x + s : x, cy = corner.includes("b") ? y + s : y;
+  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, s, 0, Math.PI * 2); ctx.closePath();
+  ctx.save(); ctx.beginPath(); ctx.rect(x, y, s, s); ctx.clip();
+  ctx.beginPath(); ctx.arc(cx, cy, s, 0, Math.PI * 2); ctx.fillStyle = c; ctx.fill(); ctx.restore();
+}
+function checker(x, y, w, h, n, a, b) {
+  const s = w / n;
+  for (let i = 0; i < n; i++) for (let j = 0; j < Math.round(h / s); j++) rect(x + i * s, y + j * s, s + .5, s + .5, (i + j) % 2 ? a : b);
+}
+function stripes(x, y, w, h, n, a, b) { rect(x, y, w, h, b); const s = w / (n * 2); for (let i = 0; i < n; i++) rect(x + i * 2 * s, y, s, h, a); }
+function spark(x, y, s, c) {                       // чотирипроменева зірка
+  ctx.beginPath(); ctx.moveTo(x, y - s);
+  ctx.quadraticCurveTo(x, y, x + s, y); ctx.quadraticCurveTo(x, y, x, y + s);
+  ctx.quadraticCurveTo(x, y, x - s, y); ctx.quadraticCurveTo(x, y, x, y - s);
+  ctx.fillStyle = c; ctx.fill();
+}
+
+function drawStand() {
+  const L = 60, Rr = 540, T = BASE_Y, B = H - 20, Wd = Rr - L;
+  // стійки-клини під вісь барабана
+  ctx.fillStyle = K;
+  ctx.beginPath(); ctx.moveTo(CX - R - 6, CY); ctx.lineTo(CX - R + 30, CY); ctx.lineTo(CX - 150, T); ctx.lineTo(CX - 215, T); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(CX + R + 6, CY); ctx.lineTo(CX + R - 30, CY); ctx.lineTo(CX + 150, T); ctx.lineTo(CX + 215, T); ctx.closePath(); ctx.fill();
+  // шийка
+  rect(CX - 26, CY + R - 6, 52, T - CY - R + 6, SKY); rect(CX - 12, CY + R - 6, 24, T - CY - R + 6, BLUE);
+  // верхній ряд: шахівниці по краях, смуги
+  checker(L, T, 120, 40, 6, K, WH); checker(Rr - 120, T, 120, 40, 6, K, WH);
+  stripes(L + 120, T, 60, 40, 4, SKY, BLUE); stripes(Rr - 180, T, 60, 40, 4, SKY, BLUE);
+  rect(CX - 60, T, 120, 40, Y);
+  // середній ряд: чверті кіл і трикутники
+  const m = T + 40, s = 80;
+  rect(L, m, Wd, s, BLUE);
+  quarter(L, m, s, Y, "tl"); quarter(L + s, m, s, SKY, "br"); rect(L + 2 * s, m, 40, s, K);
+  quarter(Rr - s, m, s, Y, "tr"); quarter(Rr - 2 * s, m, s, SKY, "bl"); rect(Rr - 2 * s - 40, m, 40, s, K);
+  // арка з лотком
+  ctx.fillStyle = Y; ctx.beginPath(); ctx.moveTo(CX - 78, B); ctx.lineTo(CX - 78, m + 50); ctx.arc(CX, m + 50, 78, Math.PI, 0); ctx.lineTo(CX + 78, B); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = K; ctx.beginPath(); ctx.moveTo(CX - 56, B); ctx.lineTo(CX - 56, m + 58); ctx.arc(CX, m + 58, 56, Math.PI, 0); ctx.lineTo(CX + 56, B); ctx.closePath(); ctx.fill();
+  // нижній ряд: півкола-«кульки» з обох боків арки
+  const bt = m + s, bh = B - bt, cols = [PINK, K, SKY, WH, Y, SKY, K, PINK];
+  rect(L, bt, CX - 78 - L, bh, WH); rect(CX + 78, bt, Rr - CX - 78, bh, WH);
+  const cw = (CX - 78 - L) / 3;
+  for (let i = 0; i < 3; i++) {
+    for (const [x0, c] of [[L + i * cw, cols[i]], [CX + 78 + i * cw, cols[i + 4]]]) {
+      ctx.beginPath(); ctx.moveTo(x0, B); ctx.arc(x0 + cw / 2, B, cw / 2, Math.PI, 0); ctx.closePath(); ctx.fillStyle = c; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = K; if (c === WH) ctx.stroke();
+    }
+  }
+  // лоток
+  ctx.fillStyle = Y; ctx.beginPath(); ctx.moveTo(CX - 70, TRAY.y + 14); ctx.lineTo(CX + 70, TRAY.y + 14); ctx.lineTo(CX + 56, B); ctx.lineTo(CX - 56, B); ctx.closePath(); ctx.fill();
+  rect(CX - 70, TRAY.y + 10, 140, 6, K);
+  rect(L - 10, B, Wd + 20, 12, K);
+}
+
+function drawDrumBack() {
+  ctx.beginPath(); ctx.arc(CX, CY, R, 0, Math.PI * 2); ctx.fillStyle = "rgba(99,148,242,.55)"; ctx.fill();
+  // ледь видимий «конструктор» на задній стінці, що обертається разом з барабаном
+  ctx.save(); ctx.beginPath(); ctx.arc(CX, CY, R, 0, Math.PI * 2); ctx.clip();
+  ctx.translate(CX, CY); ctx.rotate(angle * .5); ctx.globalAlpha = .18;
+  for (let k = 0; k < 4; k++) { ctx.rotate(Math.PI / 2); ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, R, 0, Math.PI / 2); ctx.closePath(); ctx.fillStyle = k % 2 ? WH : Y; ctx.fill(); }
+  ctx.restore();
+  // спиці
+  ctx.strokeStyle = WH; ctx.lineWidth = 6; ctx.lineCap = "butt";
+  for (let k = 0; k < 8; k++) {
+    const a = angle + k * Math.PI / 4;
+    ctx.beginPath(); ctx.moveTo(CX + Math.cos(a) * 26, CY + Math.sin(a) * 26); ctx.lineTo(CX + Math.cos(a) * R, CY + Math.sin(a) * R); ctx.stroke();
+  }
+}
+
+/* Важіль зліва, як в ігровому автоматі: ручку тягнуть на себе — кулька йде вниз по вертикалі.
+   Маскот смикає його вниз — і барабан починає крутитися */
+const LX = 40, LY = 505, LEN = 130;            // на лівому боці підставки, на висоті рук маскота
+let leverPull = 0, leverAnim = null;
+function animateLever(to, dur, done) { leverAnim = { from: leverPull, to, t: 0, dur, done }; }
+function leverKnob() {
+  // вгорі: LEN над шарніром; внизу: .55·LEN під ним (ручка «на глядача», тож стрижень коротшає)
+  return { x: LX - 6, y: LY - LEN + leverPull * LEN * 1.55 };
+}
+function knobOnScreen(p) {                       // де кулька важеля на екрані при натисканні p (0…1)
+  const r = canvas.getBoundingClientRect(), s = r.width / W;
+  return { x: r.left + (LX - 6) * s, y: r.top + (LY - LEN + p * LEN * 1.55) * s };
+}
+function drawLever() {
+  rect(LX, LY - 12, 60 - LX + 6, 24, K);                       // кріплення до підставки
+  const { x, y } = leverKnob();
+  ctx.strokeStyle = K; ctx.lineCap = "round"; ctx.lineWidth = 11 + leverPull * 4;  // ближче до глядача — товстіше
+  ctx.beginPath(); ctx.moveTo(LX, LY); ctx.lineTo(x, y); ctx.stroke();
+  rect(LX - 22, LY - 22, 44, 44, SKY); rect(LX - 22, LY - 22, 22, 22, BLUE);       // корпус шарніра
+  ctx.beginPath(); ctx.arc(LX, LY, 10, 0, Math.PI * 2); ctx.fillStyle = Y; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = K; ctx.stroke();
+  const kr = 19 + leverPull * 6;                                                    // кулька-ручка
+  ctx.beginPath(); ctx.arc(x, y, kr, 0, Math.PI * 2); ctx.fillStyle = Y; ctx.fill(); ctx.lineWidth = 5; ctx.stroke();
+  ctx.beginPath(); ctx.arc(x - kr * .32, y - kr * .32, kr * .26, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,.8)"; ctx.fill();
+}
+
+function drawDrumFront() {
+  // обід: жовте кільце з чорними краями і білими заклепками
+  ctx.beginPath(); ctx.arc(CX, CY, R + 4, 0, Math.PI * 2); ctx.lineWidth = 26; ctx.strokeStyle = K; ctx.stroke();
+  ctx.beginPath(); ctx.arc(CX, CY, R + 4, 0, Math.PI * 2); ctx.lineWidth = 18; ctx.strokeStyle = Y; ctx.stroke();
+  for (let k = 0; k < 12; k++) {
+    const a = angle + k * Math.PI / 6;
+    ctx.beginPath(); ctx.arc(CX + Math.cos(a) * (R + 4), CY + Math.sin(a) * (R + 4), 3.5, 0, Math.PI * 2); ctx.fillStyle = WH; ctx.fill();
+  }
+  // маточина
+  ctx.beginPath(); ctx.arc(CX, CY, 26, 0, Math.PI * 2); ctx.fillStyle = Y; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = K; ctx.stroke();
+  ctx.beginPath(); ctx.arc(CX, CY, 11, 0, Math.PI * 2); ctx.fillStyle = BLUE; ctx.fill();
+  // відблиск скла
+  ctx.beginPath(); ctx.arc(CX, CY, R - 24, Math.PI * 1.12, Math.PI * 1.42); ctx.strokeStyle = "rgba(255,255,255,.75)"; ctx.lineWidth = 7; ctx.lineCap = "round"; ctx.stroke();
+  ctx.beginPath(); ctx.arc(CX, CY, R - 24, Math.PI * 1.47, Math.PI * 1.52); ctx.stroke();
+}
+
+function draw(now = 0) {
+  ctx.clearRect(0, 0, W, H);
+  const t = now / 1000, boost = Math.min(1, Math.abs(omega) / 6);
+  SPARKS.forEach(([x, y, s], i) => {
+    const k = .6 + .4 * Math.sin(t * (2 + boost * 4) + i * 1.7);
+    spark(x, y, 16 * s * k * (1 + boost * .4), i % 3 === 0 ? WH : i % 3 === 1 ? Y : SKY);
+  });
+  drawStand();
+  drawLever();
+  drawDrumBack();
+  for (const b of balls) if (b.state === "in") drawBall(b.x, b.y, b.color, false);
+  drawDrumFront();
+  for (const b of balls) if (b.state !== "in") drawBall(b.x, b.y, b.color, b.state === "out", b.state === "out" ? ICON_IMG[b.i] : null);
+}
+
+
+const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min((now - last) / 1000, 1 / 30); last = now;
+  if (spinT >= 0) {
+    spinT += dt;
+    const p = spinT / SPIN_TIME;
+    omega = p < .25 ? 8 * (p / .25) : p < .7 ? 8 : 8 * Math.max(0, 1 - (p - .7) / .3);
+    if (p >= 1) { spinT = -1; omega = 0; release(); }
+  }
+  angle += omega * dt;
+  if (leverAnim) {
+    leverAnim.t = Math.min(1, leverAnim.t + dt / leverAnim.dur);
+    leverPull = leverAnim.from + (leverAnim.to - leverAnim.from) * ease(leverAnim.t);
+    if (leverAnim.t >= 1) { const d = leverAnim.done; leverAnim = null; d && d(); }
+  }
+  for (let s = 0; s < 4; s++) physics(dt / 4);
+  if (tween) {
+    tween.t = Math.min(1, tween.t + dt / tween.dur);
+    const k = ease(tween.t), b = tween.ball, P = tween.path;
+    // квадратична крива через точку виходу
+    const u = 1 - k;
+    b.x = u * u * P[0].x + 2 * u * k * P[1].x + k * k * P[2].x;
+    b.y = u * u * P[0].y + 2 * u * k * P[1].y + k * k * P[2].y;
+    if (tween.t >= 1) { const done = tween.done; tween = null; done && done(); }
+  }
+  draw(now);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+const spinBtn = document.getElementById("spin");
+const stage = document.getElementById("stage");
+const result = document.getElementById("result");
+const status = document.getElementById("status");
+
+function pick() {
+  let i; do { i = Math.floor(Math.random() * DIRECTIONS.length); } while (i === lastChosen && DIRECTIONS.length > 1);
+  return i;
+}
+
+function spin() {
+  if (busy) return;
+  busy = true; spinBtn.disabled = true; stage.classList.add("spinning");
+  status.textContent = "Лототрон крутиться…";
+  chosen = balls[pick()];
+  if (reduceMotion) { setTimeout(release, 400); return; }
+  // маскот тягнеться до важеля, смикає його вниз — барабан рушає, важіль пружинить назад
+  const go = () => { spinT = 0; animateLever(0, .45); };          // барабан рушає, важіль пружинить назад
+  if (window.mascot) mascot.pullLever(go);
+  else setTimeout(() => animateLever(1, .55, go), 380);
+}
+
+function release() {
+  const b = chosen; b.state = "moving";
+  stage.classList.remove("spinning"); window.mascot && mascot.cheer();
+  tween = {
+    ball: b, t: 0, dur: reduceMotion ? .01 : 1.1,
+    path: [{ x: b.x, y: b.y }, { x: EXIT.x, y: EXIT.y + 40 }, { x: TRAY.x, y: TRAY.y - 6 }],
+    done: () => { b.state = "out"; setTimeout(showResult, reduceMotion ? 0 : 350); }
+  };
+}
+
+function showResult() {
+  const [title, desc] = DIRECTIONS[chosen.i];
+  lastChosen = chosen.i;
+  document.getElementById("r-title").textContent = title;
+  document.getElementById("r-desc").textContent = desc;
+  const rb = document.getElementById("r-ball");
+  rb.style.background = chosen.color;
+  document.getElementById("r-icon").src = ICONS[chosen.i];
+  rb.style.borderColor = chosen.color === "#FFFFFF" ? "#3950F4" : "#fff";
+  result.classList.add("open"); result.setAttribute("aria-hidden", "false");
+  status.textContent = "Ваш напрям: " + title;
+  document.getElementById("r-go").focus();
+}
+
+function again() {
+  result.classList.remove("open"); result.setAttribute("aria-hidden", "true");
+  // кулька повертається в барабан згори
+  const b = chosen;
+  tween = {
+    ball: b, t: 0, dur: reduceMotion ? .01 : .7,
+    path: [{ x: b.x, y: b.y }, { x: CX + 60, y: CY - R - 60 }, { x: CX, y: CY - R * .5 }],
+    done: () => { b.state = "in"; b.vx = (Math.random() - .5) * 200; b.vy = 0; busy = false; spinBtn.disabled = false; spin(); }
+  };
+}
+
+spinBtn.addEventListener("click", spin);
+document.getElementById("r-again").addEventListener("click", again);
+// Закрити картку (хрестик, Escape, клік поза карткою): кулька повертається в барабан
+function closeResult() {
+  if (!result.classList.contains("open")) return;
+  result.classList.remove("open"); result.setAttribute("aria-hidden", "true");
+  const b = chosen;
+  tween = {
+    ball: b, t: 0, dur: reduceMotion ? .01 : .7,
+    path: [{ x: b.x, y: b.y }, { x: CX + 60, y: CY - R - 60 }, { x: CX, y: CY - R * .5 }],
+    done: () => { b.state = "in"; b.vx = (Math.random() - .5) * 200; b.vy = 0; busy = false; spinBtn.disabled = false; }
+  };
+  window.mascot && mascot.invite();
+  spinBtn.focus();
+}
+document.getElementById("r-close").addEventListener("click", closeResult);
+result.addEventListener("click", e => { if (e.target === result) closeResult(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeResult(); });
+
+/* ---------- «Режисер» маскота: сценки з кадрів, живий персонаж як Жужа ----------
+   Кадри лежать в assets/mascot/*.webp, список — frames.json. Якщо кадру ще немає,
+   береться запасний (FALLBACK), тож нові пози підхоплюються без правок коду. */
+const mascot = (() => {
+  const box = document.getElementById("mascot"), img = document.getElementById("mascot-img");
+  const V = "?v=4", BASE = "assets/mascot/";
+  const FALLBACK = {
+    "idle-13": "idle-12",
+    "lever-01": "idle-06", "lever-02": "idle-03", "lever-03": "idle-02", "lever-04": "idle-02", "lever-05": "watch-03", "lever-06": "idle-07",
+    "watch-01": "idle-07", "watch-02": "idle-06", "watch-04": "idle-07", "watch-05": "idle-04", "watch-06": "watch-03",
+    "cheer-02": "cheer-01", "cheer-03": "idle-02", "cheer-04": "cheer-01", "cheer-05": "cheer-07", "cheer-06": "idle-06",
+    "cheer-08": "watch-03", "cheer-09": "cheer-01", "cheer-10": "idle-12",
+    "poke-01": "idle-07", "poke-02": "cheer-01", "poke-03": "idle-11", "poke-04": "watch-03", "poke-05": "idle-04", "poke-06": "idle-07", "poke-07": "cheer-01",
+    "invite-01": "idle-08", "invite-02": "idle-09", "invite-03": "idle-04",
+    "sleep-01": "idle-04", "sleep-02": "idle-03", "sleep-03": "idle-12",
+  };
+  // де в кадрі долоні (частка ширини/висоти кадру) і наскільки в цю мить натиснуто важіль
+  const HANDS = { "lever-02": [.83, .168, 0], "lever-03": [.814, .415, .3], "lever-04": [.892, .613, .65], "lever-05": [.755, .796, 1] };
+  const frameBox = box.querySelector(".mascot-frame");
+  let frames = new Set(), timer = null, mode = "idle", lastAct = performance.now();
+  const r = a => a[Math.floor(Math.random() * a.length)];
+  const imgB = box.querySelector(".layer-b");
+  let cur = "idle-01", front = img;                 // видимий шар
+  function show(n) {
+    let f = n; while (!frames.has(f) && FALLBACK[f]) f = FALLBACK[f];
+    if (!frames.has(f)) return;
+    let x = 0, y = 0;
+    if (f === n && HANDS[n] && typeof knobOnScreen === "function") {   // ставимо долоні на кульку важеля
+      const [hx, hy, p] = HANDS[n], r = frameBox.getBoundingClientRect(), k = knobOnScreen(p);
+      x = (k.x - (r.left + hx * r.width)) / r.width * 100;
+      y = (k.y - (r.top + hy * r.height)) / r.height * 100;
+    }
+    const back = front === img ? imgB : img;
+    if (f === cur) { front.style.setProperty("--mx", x + "%"); front.style.setProperty("--my", y + "%"); return; }
+    cur = f;
+    back.style.setProperty("--mx", x + "%"); back.style.setProperty("--my", y + "%");
+    back.src = BASE + f + ".webp" + V;
+    // перехід: новий кадр з'являється поверх старого (без «смикання» від миттєвої заміни)
+    const swap = () => {                            // старий шар гасне, новий з'являється — одночасно
+      if (back === imgB) { imgB.classList.add("on"); img.classList.add("off"); }
+      else { img.classList.remove("off"); imgB.classList.remove("on"); }
+    };
+    back.decode ? back.decode().then(swap, swap) : swap();
+    front = back;
+  }
+  function kick(cls) { box.classList.remove("bounce", "tug", "wave", "sway"); void box.offsetWidth; box.classList.add(cls); }
+
+  // Сценки. Правило: поза триматься ≥ 300 мс (у спокої 1–2 с), жодних швидких «туди-сюди» кадрів —
+  // інакше різні малюнки зливаються в тремтіння. Махання й погойдування — CSS-рухом цілої наліпки.
+  const IDLE = [
+    [["idle-06", 1800]],                                        // задивився на барабан
+    [["idle-05", 1600]],                                        // глянув у інший бік
+    [["idle-08", 2100, "wave"]],                                // махає (рух — CSS)
+    [["idle-07", 1500]],                                        // «ого!»
+    [["idle-10", 1800, "sway"]],                                // тупцяє, руки в боки
+    [["idle-11", 1500], ["idle-12", 1300]],                     // чухає маківку, знизує плечима
+    [["idle-03", 1400]],                                        // потягнувся
+    [["idle-13", 1600]],                                        // гордий
+    [["invite-01", 1800], ["invite-02", 1400]],                 // кличе до кнопки
+    [["idle-04", 1200]],                                        // мрійливо примружився
+  ];
+  function step(seq, i, then) {
+    if (i >= seq.length) return then && then();
+    const [n, ms, fx] = seq[i]; show(n); if (fx) kick(fx);
+    timer = setTimeout(() => step(seq, i + 1, then), ms);
+  }
+  function play(seq, then) { clearTimeout(timer); step(seq, 0, then); }
+  function idle() {
+    mode = "idle";
+    if (performance.now() - lastAct > 25000) return sleep();
+    play([["idle-01", 3000 + Math.random() * 3000]], () => play(r(IDLE), idle));   // переважно спокійно стоїть
+  }
+  function sleep() {
+    mode = "sleep";
+    play([["sleep-02", 1600], ["sleep-01", 4000], ["invite-03", 3500], ["sleep-01", 4500]], () => mode === "sleep" && sleep());
+  }
+  function watch() {
+    mode = "watch";
+    play([["watch-01", 900], ["watch-02", 1000], ["watch-03", 700, "bounce"], ["watch-04", 900], ["watch-05", 1000]],
+         () => mode === "watch" && watch());
+  }
+  return {
+    async load() {
+      try { (await (await fetch(BASE + "frames.json" + V)).json()).forEach(n => frames.add(n)); }
+      catch (e) { frames.add("idle-01"); }
+      frames.forEach(n => { const i = new Image(); i.src = BASE + n + ".webp" + V; });
+      if (reduceMotion) return show("idle-01");
+      idle();
+    },
+    pullLever(onPulled) {
+      lastAct = performance.now(); mode = "lever";
+      if (!frames.has("lever-03")) { kick("tug"); animateLever(1, .55, onPulled); return play([["idle-06", 600]], watch); }
+      // кожен кадр тягне важіль до своєї висоти: схопив угорі → голова → груди → донизу
+      clearTimeout(timer);
+      const seq = [["lever-01", 380, null], ["lever-02", 400, null], ["lever-03", 380, [.3, .32]], ["lever-04", 380, [.65, .32]], ["lever-05", 450, [1, .28]]];
+      let i = 0;
+      const step = () => {
+        if (i >= seq.length) { onPulled && onPulled(); show("lever-06"); timer = setTimeout(watch, 600); return; }
+        const [n, ms, lv] = seq[i++]; show(n); if (lv) animateLever(lv[0], lv[1]);
+        timer = setTimeout(step, ms);
+      };
+      step();
+    },
+    cheer() {
+      lastAct = performance.now(); mode = "cheer"; kick("bounce");
+      play([["cheer-02", 700], ["cheer-04", 900, "wave"], ["cheer-07", 1400]], () => show("cheer-06"));
+    },
+    invite() {
+      lastAct = performance.now();
+      play([["invite-01", 1800], ["idle-13", 1200]], idle);
+    },
+    poke() {
+      if (reduceMotion || mode === "lever" || mode === "watch") return;
+      lastAct = performance.now(); kick("bounce");
+      if (mode === "sleep") return play([["sleep-03", 1300]], idle);
+      play(r([
+        [["poke-01", 1200]],
+        [["poke-02", 1200], ["poke-07", 1100]],
+        [["poke-03", 1500, "sway"]],
+        [["poke-04", 1600]],
+        [["poke-05", 1400]],
+        [["cheer-08", 1200, "sway"]],
+        [["cheer-07", 1400]],
+      ]), idle);
+    },
+  };
+})();
+window.mascot = mascot;
+mascot.load();
+document.getElementById("mascot").addEventListener("click", () => mascot.poke());
+document.getElementById("mascot").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); mascot.poke(); } });
+
+/* ---------- Сторіс-інтро: 4 кадри, автоперехід, тап ліворуч/праворуч, «Пропустити», показ лише першого разу ---------- */
+(() => {
+  const intro = document.getElementById("intro"), card = document.getElementById("intro-card");
+  const slides = [...intro.querySelectorAll(".intro-slide")], bars = [...intro.querySelectorAll(".intro-bar i")];
+  const DUR = [4200, 4200, 4000, 0];                 // останній кадр чекає на «Крутити»
+  const KEY = "uvs-lototron-intro-seen";
+  const q = new URLSearchParams(location.search);
+  let seen = false; try { seen = localStorage.getItem(KEY) === "1"; } catch (e) {}
+  if (q.has("intro")) seen = false;                  // ?intro — показати ще раз
+  if (seen || q.has("no-intro")) return;
+
+  // кульки з іконками напрямів: дощ (кадр 2) і хоровод довкола маскота (кадр 3)
+  const ballHTML = i => `<div class="intro-ball" style="background:${COLORS[i % COLORS.length]}"><b><img src="${ICONS[i]}" alt=""></b></div>`;
+  const rain = document.getElementById("intro-rain");
+  const spots = [[6, 54], [20, 62], [70, 58], [84, 50], [12, 76], [80, 72], [30, 47], [60, 46], [44, 70], [90, 84], [2, 88], [64, 84]];
+  rain.innerHTML = spots.map(([x, y], k) => ballHTML(k % ICONS.length)).join("");
+  [...rain.children].forEach((b, k) => { const [x, y] = spots[k]; b.style.left = x + "%"; b.style.top = "0"; b.style.setProperty("--land", `calc(${y} * var(--ch) / 100)`); b.style.animationDelay = (k * 0.12) + "s"; });
+  const orbit = document.getElementById("intro-orbit"), N = 7;
+  orbit.innerHTML = Array.from({ length: N }, (_, k) => ballHTML((k * 2 + 3) % ICONS.length)).join("");
+  const sizeVars = () => { const r = card.getBoundingClientRect(); card.style.setProperty("--cw", r.width + "px"); card.style.setProperty("--ch", r.height + "px");
+    [...orbit.children].forEach((b, k) => { const a = k / N * Math.PI * 2, rr = r.width * .36; b.style.position = "absolute"; b.style.left = Math.cos(a) * rr + "px"; b.style.top = Math.sin(a) * rr * .8 + "px"; }); };
+
+  let cur = -1, t0 = 0, paused = false, pausedAt = 0, raf = 0;
+  function go(n) {
+    if (n < 0) n = 0;
+    if (n >= slides.length) return close();
+    cur = n; t0 = performance.now();
+    slides.forEach((s, k) => { s.classList.toggle("on", k === n); s.setAttribute("aria-hidden", k === n ? "false" : "true"); });
+    bars.forEach((b, k) => b.style.width = k < n ? "100%" : "0%");
+    if (n === slides.length - 1) bars[n].style.width = "100%";
+  }
+  function tick(now) {
+    if (!paused && cur >= 0 && DUR[cur]) {
+      const p = Math.min(1, (now - t0) / DUR[cur]);
+      bars[cur].style.width = p * 100 + "%";
+      if (p >= 1) go(cur + 1);
+    }
+    raf = requestAnimationFrame(tick);
+  }
+  function close(thenSpin) {
+    try { localStorage.setItem(KEY, "1"); } catch (e) {}
+    cancelAnimationFrame(raf);
+    intro.classList.add("leaving");
+    document.removeEventListener("keydown", onKey);
+    setTimeout(() => { intro.hidden = true; document.body.style.overflow = ""; if (thenSpin) spin(); else spinBtn.focus(); }, reduceMotion ? 0 : 600);
+  }
+  function onKey(e) {
+    if (e.key === "Escape") { e.preventDefault(); close(); }
+    else if (e.key === "ArrowRight") go(cur + 1);
+    else if (e.key === "ArrowLeft") go(cur - 1);
+  }
+  intro.querySelector(".intro-tap.next").addEventListener("click", () => go(cur + 1));
+  intro.querySelector(".intro-tap.prev").addEventListener("click", () => go(cur - 1));
+  document.getElementById("intro-skip").addEventListener("click", () => close());
+  document.getElementById("intro-go").addEventListener("click", () => close(true));
+  // утримання пальцем/мишею ставить кадр на паузу, як у сторіс
+  card.addEventListener("pointerdown", e => { if (e.target.closest(".intro-skip, .intro-go")) return; paused = true; pausedAt = performance.now(); });
+  addEventListener("pointerup", () => { if (paused) { t0 += performance.now() - pausedAt; paused = false; } });
+
+  intro.hidden = false; document.body.style.overflow = "hidden";
+  sizeVars(); addEventListener("resize", sizeVars);
+  document.addEventListener("keydown", onKey);
+  go(0); card.focus({ preventScroll: true });
+  raf = requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

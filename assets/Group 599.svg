@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" fill="none">
+<g clip-path="url(#clip0_790_127)">
+<path d="M-1.70312 253.703H247.568C247.568 391.406 135.964 503.031 -1.70312 503.031V253.703Z" fill="#6394F2"/>
+<path d="M247.63 503.328V254C385.297 254 496.901 365.63 496.901 503.328H247.63Z" fill="#FDDA24"/>
+<mask id="mask0_790_127" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="250" height="251">
+<path d="M0 0.00488281H249.333V250.666H0V0.00488281Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_790_127)">
+<path d="M248.167 0.583008V249.911C110.495 249.911 -1.10938 138.286 -1.10938 0.583008H248.167Z" fill="#6394F2"/>
+</g>
+<mask id="mask1_790_127" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="249" y="0" width="252" height="251">
+<path d="M249.333 0.00488281H500V250.666H249.333V0.00488281Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_790_127)">
+<path d="M499.021 249.974H249.75C249.75 112.276 361.354 0.645508 499.021 0.645508V249.974Z" fill="#FDDA24"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_790_127">
+<rect width="500" height="500" fill="white"/>
+</clipPath>
+</defs>
+</svg>
