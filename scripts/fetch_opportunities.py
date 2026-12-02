@@ -19,6 +19,7 @@ SLUGS = ["dopomoga-zaxisnikam", "reguliarne-volonterstvo", "onlain-volonterstvo"
          "vidbudova", "osvita-ta-nauka", "sportivne-volonterstvo", "psixologicna-dopomoga", "kultura-ta-mistectvo",
          "ekologiia", "zoozaxist", "perekladi-ta-zurnalistika", "miznarodne-volonterstvo", "donorstvo-krovi", "pravozaxist"]
 PER_TYPE = 3
+MAX_PAGES = 3        # до 30 можливостей на тип — щоб було з кого обрати різні організації
 OUT = pathlib.Path(__file__).resolve().parents[1] / "assets" / "opportunities.json"
 
 
@@ -26,12 +27,39 @@ def text(s):
     return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s))).strip()
 
 
+def fetch_page(slug, n):
+    req = urllib.request.Request(f"{BASE}/events?tags%5B%5D={slug}&page={n}", headers={"User-Agent": "UVS volunteer-day site (opportunities sync)"})
+    return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+
+
 def fetch(slug):
-    req = urllib.request.Request(f"{BASE}/events?tags%5B%5D={slug}", headers={"User-Agent": "UVS volunteer-day site (opportunities sync)"})
-    page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    """Кандидати з перших сторінок, потім — по одній можливості від кожної організації."""
+    cands, seen = [], set()
+    for n in range(1, MAX_PAGES + 1):
+        page = fetch_page(slug, n)
+        cands += parse(page, seen)
+        if page.count('data-event="') < 10:          # остання сторінка (рахуємо всі картки, і прострочені)
+            break
+        time.sleep(1)
+    picked, orgs = [], set()
+    for c in cands:                                  # спершу різні організації
+        key = c["org"].lower()
+        if key not in orgs:
+            picked.append(c); orgs.add(key)
+        if len(picked) >= PER_TYPE:
+            return picked
+    for c in cands:                                  # якщо організацій менше трьох — добираємо
+        if c not in picked:
+            picked.append(c)
+        if len(picked) >= PER_TYPE:
+            break
+    return picked
+
+
+def parse(page, seen):
     page = re.sub(r"<svg.*?</svg>", "", page, flags=re.S)
     today = dt.date.today().isoformat()
-    items, seen = [], set()
+    items = []
     for chunk in re.split(r'(?=<div\s+data-event=")', page)[1:]:
         m = re.search(r'class="eventCard__text"[^>]*>(.*?)</a>', chunk, re.S)
         link = re.search(r'href="(https://platforma\.volunteer\.country/event/[^"]+)"\s+class="eventCard__text"', chunk)
@@ -52,8 +80,6 @@ def fetch(slug):
             "place": meta[1] if len(meta) > 1 else "",
             "image": (BASE + img.group(1)) if img and img.group(1).startswith("/") else (img.group(1) if img else ""),
         })
-        if len(items) >= PER_TYPE:
-            break
     return items
 
 

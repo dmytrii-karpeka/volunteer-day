@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:15Z",
+ "updated": "2026-12-02T11:20Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -11,20 +11,20 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10901/44881d140ca85b080b30817b994e0c51865a8620.png"
    },
    {
-    "title": "Долучайтеся до БФ «Сила для Сильних» у ролі операційного менеджера/-ки контент-напряму",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-operaciinogo-menedzera-ki-kontent-napriamu",
-    "org": "Благодійний фонд «Сила для Сильних»",
-    "dates": "16 листопада 2026 - 16 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10886/65547d809992d1cc032b6ca6e3cf2ca6d20c103a.png"
+    "title": "Долучайтеся до команди ГО «Тарілка»",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-go-tarilka",
+    "org": "Громадська організація \"Тарілка\"",
+    "dates": "27 липня 2026 - 31 грудня 2026",
+    "place": "Львів",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10651/2b04feda119a5818b6ab3839ff4b059beec3caaa.png"
    },
    {
-    "title": "Долучайтеся до БФ «Сила для Сильних» у ролі HR-спеціаліста/-ки з розвитку спільноти",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-hr-specialista-ki-z-rozvitku-spilnoti",
-    "org": "Благодійний фонд «Сила для Сильних»",
-    "dates": "16 листопада 2026 - 16 грудня 2026",
+    "title": "Викладайте англійську для військових разом з «Азов Дбає»",
+    "url": "https://platforma.volunteer.country/event/angliiska-onlain",
+    "org": "Азов Дбає - відділ соціального супроводу 1-го корпусу НГУ «Азов»",
+    "dates": "14 жовтня 2026 - 31 грудня 2026",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10885/65547d809992d1cc032b6ca6e3cf2ca6d20c103a.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10826/1b2fe9934a1fb0853380596a76f583871405f17b.png"
    }
   ],
   "reguliarne-volonterstvo": [
@@ -71,12 +71,12 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10620/d07829596c3c47e9862dda24a1270c35137552a3.png"
    },
    {
-    "title": "Долучайтеся до команди волонтерів/-ок TourniCAT у ролі програміста/-ки",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-volonteriv-ok-tournicat-u-roli-programista",
-    "org": "TourniCAT",
-    "dates": "15 липня 2026 - 7 грудня 2026",
+    "title": "Допомагайте створювати платформу «Бувало», що об'єднує людей",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-buvalo-stvoriui-platformu-shho-objednuje-liudei",
+    "org": "Buvalo",
+    "dates": "23 листопада 2026 - 31 грудня 2026",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10618/63e748f484c397934b53a60ca911c34a0743e7b6.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10918/edfe5680295d143e77b8cc430f0f34732fa1f0f3.jpg"
    }
   ],
   "socialne-volonterstvo": [
@@ -141,12 +141,12 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10618/63e748f484c397934b53a60ca911c34a0743e7b6.png"
    },
    {
-    "title": "Приєднуйтеся до проекту TourniCAT у ролі SMM-менеджера/-ки",
-    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-proektu-tournicat-u-roli-smm-menedzera-ki",
-    "org": "TourniCAT",
-    "dates": "15 липня 2026 - 7 березня 2027",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10619/d07829596c3c47e9862dda24a1270c35137552a3.png"
+    "title": "Ставайте волонтером/-кою в UBMDR",
+    "url": "https://platforma.volunteer.country/event/stan-volonterom-ubmdr-ricna-programa-cerguvannia-v-oxmatditi-abo-dopomoga-na-podiiax",
+    "org": "Український реєстр донорів кісткового мозку (UBMDR)",
+    "dates": "10 листопада 2026 - 15 грудня 2026",
+    "place": "10 листопада 2026 - 15 грудня 2026",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10872/4c9a6f603340a07914e7067bb573d26de6018af0.png"
    }
   ],
   "sportivne-volonterstvo": [
@@ -219,12 +219,12 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10922/3ad6d4c277816eb504ad9a4a79e17a9608bbe411.jpg"
    },
    {
-    "title": "Приєднуйтеся до медіавідділу Volosvita",
-    "url": "https://platforma.volunteer.country/event/prijednuisia-do-mediaviddilu-volosvita",
-    "org": "VOLOSVITA",
-    "dates": "24 листопада 2026 - 29 лютого 2028",
+    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
+    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
+    "org": "Max Sir International Film Festival",
+    "dates": "24 травня 2026 - 31 грудня 2026",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10924/3ad6d4c277816eb504ad9a4a79e17a9608bbe411.jpg"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
    }
   ],
   "ekologiia": [
@@ -263,20 +263,20 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10691/dd7d2cb586e52efbb9d715bcb9fa2de3f8fb5fbc.png"
    },
    {
-    "title": "Долучайтеся до команди Life Above All у ролі відеокреатора/-ки",
-    "url": "https://platforma.volunteer.country/event/stavai-videokreatorom-koiu-u-komandi-life-above-all",
-    "org": "Life Above All",
-    "dates": "28 вересня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10795/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
-   },
-   {
     "title": "Ставайте волонтером/-кою у благодійній програмі «Тварини поруч»",
     "url": "https://platforma.volunteer.country/event/stan-volonterom-blagodiinoyi-programi-tvarini-poruc",
     "org": "Фонд Солідарності з Україною",
     "dates": "16 жовтня 2026 - 16 січня 2027",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10831/84e074554161873b1889d5715bd2a11b8a0b830f.jpg"
+   },
+   {
+    "title": "Долучайтеся до вигулу собачок з Patron Pet Center",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-vigulu-sobacok-z-patron-center",
+    "org": "Patron Pet Center",
+    "dates": "1 січня 2025 - 31 грудня 2027",
+    "place": "Київ",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9316/13748ee0a1a6a7dd383169727cfb7168139cbaf6.jpg"
    }
   ],
   "perekladi-ta-zurnalistika": [
@@ -341,20 +341,20 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10619/d07829596c3c47e9862dda24a1270c35137552a3.png"
    },
    {
-    "title": "Приєднуйтеся до команди TourniCAT у ролі грантрайтера/-ки",
-    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-komandi-tournicat-u-roli-grantraitera-ki",
-    "org": "TourniCAT",
-    "dates": "15 липня 2026 - 15 липня 2027",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10620/d07829596c3c47e9862dda24a1270c35137552a3.png"
+    "title": "Ставайте волонтером/-кою в UBMDR",
+    "url": "https://platforma.volunteer.country/event/stan-volonterom-ubmdr-ricna-programa-cerguvannia-v-oxmatditi-abo-dopomoga-na-podiiax",
+    "org": "Український реєстр донорів кісткового мозку (UBMDR)",
+    "dates": "10 листопада 2026 - 15 грудня 2026",
+    "place": "10 листопада 2026 - 15 грудня 2026",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10872/4c9a6f603340a07914e7067bb573d26de6018af0.png"
    },
    {
-    "title": "Долучайтеся до команди волонтерів/-ок TourniCAT у ролі програміста/-ки",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-volonteriv-ok-tournicat-u-roli-programista",
-    "org": "TourniCAT",
-    "dates": "15 липня 2026 - 7 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10618/63e748f484c397934b53a60ca911c34a0743e7b6.png"
+    "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
+    "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
+    "org": "Victory Beats",
+    "dates": "26 лютого 2026 - 31 грудня 2026",
+    "place": "26 лютого 2026 - 31 грудня 2026",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
    }
   ],
   "pravozaxist": [
