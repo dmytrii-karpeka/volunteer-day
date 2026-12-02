@@ -108,7 +108,21 @@
     font-family: "NAMU1850", "Montserrat", sans-serif; font-weight: 400;
     font-size: clamp(30px, 4.4vw, 42px); line-height: 1.08; margin: 0 0 14px; color: var(--blue);
   }
-  .card p.desc { font-size: 18px; line-height: 1.45; margin: 0 0 26px; }
+  .card p.desc { font-size: 18px; line-height: 1.45; margin: 0 0 22px; }
+  /* Свіжі можливості з Платформи для обраного напряму */
+  .opps { text-align: left; margin: 0 0 22px; }
+  .opps[hidden] { display: none; }
+  .opps h3 { font: 700 13px "Montserrat", sans-serif; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); margin: 0 0 8px; }
+  .opps ul { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--black); }
+  .opps li { border-bottom: 1px solid rgba(0,0,0,.15); }
+  .opps a { display: flex; gap: 12px; align-items: center; padding: 10px 2px; color: var(--black); text-decoration: none; }
+  .opps a:hover .opp-title, .opps a:focus-visible .opp-title { text-decoration: underline; }
+  .opps a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .opp-pic { flex: 0 0 52px; height: 52px; background: var(--sky) center / cover no-repeat; }
+  .opp-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.3; }
+  .opp-meta { display: block; font-size: 13px; color: #444; margin-top: 3px; }
+  .result { overflow-y: auto; padding-top: 56px; }
+  .result .card { margin: auto; }
   .actions { display: flex; flex-direction: column; gap: 12px; align-items: center; }
   .go {
     display: inline-block; text-decoration: none; background: var(--blue); color: var(--white);
@@ -246,8 +260,12 @@
       <p class="label">Ваш напрям волонтерства</p>
       <h2 id="r-title"></h2>
       <p class="desc" id="r-desc"></p>
+      <section class="opps" id="r-opps" hidden>
+        <h3>Можна долучитися вже зараз</h3>
+        <ul id="r-opps-list"></ul>
+      </section>
       <div class="actions">
-        <a class="btn go" id="r-go" href="https://platforma.volunteer.country" target="_blank" rel="noopener">Знайти можливості на Волонтерській Платформі</a>
+        <a class="btn go" id="r-go" href="https://platforma.volunteer.country/events" target="_blank" rel="noopener">Усі можливості напряму на Платформі</a>
         <button class="btn again" id="r-again" type="button">Спробувати ще раз</button>
       </div>
     </div>
@@ -579,6 +597,32 @@ function release() {
   };
 }
 
+/* Можливості з Платформи: assets/opportunities.json оновлює GitHub Action кожні 6 годин (scripts/fetch_opportunities.py) */
+const TYPE_SLUGS = ["dopomoga-zaxisnikam", "reguliarne-volonterstvo", "onlain-volonterstvo", "socialne-volonterstvo",
+  "vidbudova", "osvita-ta-nauka", "sportivne-volonterstvo", "psixologicna-dopomoga", "kultura-ta-mistectvo",
+  "ekologiia", "zoozaxist", "perekladi-ta-zurnalistika", "miznarodne-volonterstvo", "donorstvo-krovi", "pravozaxist"];
+const oppsData = fetch("assets/opportunities.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null);
+const until = d => { const m = (d || "").match(/-\s*(\d{1,2}\s+\S+)/); return m ? "до " + m[1] : ""; };
+async function renderOpps(slug) {
+  const box = document.getElementById("r-opps"), ul = document.getElementById("r-opps-list");
+  box.hidden = true; ul.innerHTML = "";
+  const data = await oppsData, list = (data && data.types && data.types[slug]) || [];
+  if (!list.length) return;                          // немає даних — лишається кнопка на всі можливості
+  for (const o of list) {
+    const li = document.createElement("li"), a = document.createElement("a");
+    a.href = o.url; a.target = "_blank"; a.rel = "noopener";
+    const pic = document.createElement("span"); pic.className = "opp-pic"; pic.setAttribute("aria-hidden", "true");
+    if (o.image) pic.style.backgroundImage = `url("${o.image.replace(/"/g, "%22")}")`;
+    const body = document.createElement("span");
+    const t = document.createElement("span"); t.className = "opp-title"; t.textContent = o.title;
+    const m = document.createElement("span"); m.className = "opp-meta";
+    m.textContent = [o.org, [o.place, until(o.dates)].filter(Boolean).join(", ")].filter(Boolean).join("\n");
+    m.style.whiteSpace = "pre-line";
+    body.append(t, m); a.append(pic, body); li.append(a); ul.append(li);
+  }
+  box.hidden = false;
+}
+
 function showResult() {
   const [title, desc] = DIRECTIONS[chosen.i];
   lastChosen = chosen.i;
@@ -587,6 +631,9 @@ function showResult() {
   const rb = document.getElementById("r-ball");
   rb.style.background = chosen.color;
   document.getElementById("r-icon").src = ICONS[chosen.i];
+  const slug = TYPE_SLUGS[chosen.i];
+  document.getElementById("r-go").href = "https://platforma.volunteer.country/events?tags%5B%5D=" + slug;
+  renderOpps(slug);
   rb.style.borderColor = chosen.color === "#FFFFFF" ? "#3950F4" : "#fff";
   result.classList.add("open"); result.setAttribute("aria-hidden", "false");
   status.textContent = "Ваш напрям: " + title;
