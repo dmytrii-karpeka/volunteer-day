@@ -242,6 +242,20 @@
   </div>
 
 <script>
+/* ---------- Google Analytics 4: спільний ресурс «Лендинги УВС» ----------
+   Один ідентифікатор потоку на всі лендинги; кожен лендинг підписується параметром landing.
+   Вставте G-… у GA_ID. Поки порожньо — нічого не вантажиться й не надсилається. */
+const GA_ID = "";
+const LANDING = "volunteer_day";
+function track(name, params) { if (window.gtag) gtag("event", name, Object.assign({ landing: LANDING }, params)); }
+if (GA_ID) {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", GA_ID, { landing: LANDING });
+  const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+  document.head.append(s);
+}
 // Тексти — з ТЗ. Виправлено два місця: «Діліться знаннями» (було «Діліться зі знаннями»)
 // і «обмінюйтеся досвідом» (було «обмінюйся» — ми комунікуємо на «ви»).
 const DIRECTIONS = [
@@ -509,6 +523,7 @@ function pick() {
 
 function spin() {
   if (busy) return;
+  track("spin_start");
   busy = true; spinBtn.disabled = true; stage.classList.add("spinning");
   status.textContent = "Барабан крутиться…";
   chosen = balls[pick()];
@@ -551,6 +566,7 @@ async function renderOpps(slug) {
   for (const o of list) {
     const li = document.createElement("li"), a = document.createElement("a");
     a.href = withUtm(o.url, slug); a.target = "_blank"; a.rel = "noopener";
+    a.addEventListener("click", () => track("opportunity_click", { direction: slug, organization: o.org }));
     const pic = document.createElement("span"); pic.className = "opp-pic"; pic.setAttribute("aria-hidden", "true");
     if (o.image) pic.style.backgroundImage = `url("${o.image.replace(/"/g, "%22")}")`;
     const body = document.createElement("span");
@@ -609,6 +625,7 @@ async function makeStory(i, color) {
   return await new Promise(res => cv.toBlob(b => res(b ? new File([b], "mii-napriam-volonterstva.png", { type: "image/png" }) : null), "image/png"));
 }
 document.getElementById("r-share").addEventListener("click", async () => {
+  track("share_story", { direction: TYPE_SLUGS[chosen.i] });
   const note = document.getElementById("r-share-note");
   const file = shareFile || await makeStory(chosen.i, chosen.color);
   if (!file) { note.textContent = "Не вдалося зібрати картинку, спробуйте ще раз"; return; }
@@ -623,8 +640,11 @@ document.getElementById("r-share").addEventListener("click", async () => {
   note.textContent = "Картинку збережено";
 });
 
+document.getElementById("r-go").addEventListener("click", () => track("all_opportunities_click", { direction: TYPE_SLUGS[chosen.i] }));
+
 function showResult() {
   const [title, desc] = DIRECTIONS[chosen.i];
+  track("result_shown", { direction: TYPE_SLUGS[chosen.i] });
   lastChosen = chosen.i;
   document.getElementById("r-title").textContent = title;
   document.getElementById("r-desc").textContent = desc;
