@@ -118,7 +118,8 @@
   .share-btn:hover { background: var(--blue); }
   .share-btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
   .share-btn svg { width: 20px; height: 20px; }
-  .share-note { display: block; font-size: 12px; font-weight: 500; margin-top: 8px; min-height: 1em; }
+  .share-note { display: block; font-size: 12px; font-weight: 500; margin-top: 8px; }
+  .share-note:empty { display: none; }
   /* Свіжі можливості з Платформи для обраного напряму */
   .opps { text-align: left; margin: 0 0 22px; }
   .opps[hidden] { display: none; }
@@ -129,17 +130,39 @@
   .opps a:hover .opp-title, .opps a:focus-visible .opp-title { text-decoration: underline; }
   .opps a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
   .opp-pic { flex: 0 0 52px; height: 52px; background: var(--sky) center / cover no-repeat; }
-  .opp-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.3; }
-  .opp-meta { display: block; font-size: 13px; color: #444; margin-top: 3px; }
+  .opp-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-weight: 700; font-size: 15px; line-height: 1.3; }
+  .opp-meta { display: block; font-size: 13px; color: #444; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .opps a > span:last-child { min-width: 0; }
   .result { overflow-y: auto; padding-top: 56px; }
+  @media (max-width: 600px) {
+    .result { padding: 44px 10px 10px; }
+    .card { padding: 26px 16px 16px; }
+    .ball-big { width: 66px; height: 66px; margin: -60px auto 8px; border-width: 4px; }
+    .ball-icon { width: 44px; height: 44px; } .ball-icon img { width: 27px; height: 27px; }
+    .card .label { font-size: 13px; margin-bottom: 2px; }
+    .card h2 { font-size: 28px; margin-bottom: 8px; }
+    .card p.desc { font-size: 15px; line-height: 1.4; margin-bottom: 14px; }
+    .share { padding: 12px; margin-bottom: 14px; }
+    .share p { font-size: 13px; line-height: 1.35; margin-bottom: 10px; }
+    .share-btn { font-size: 15px; padding: 11px 12px; }
+    .opps { margin-bottom: 14px; }
+    .opps h3 { font-size: 12px; margin-bottom: 4px; }
+    .opps a { padding: 7px 0; gap: 10px; }
+    .opp-pic { flex-basis: 40px; height: 40px; }
+    .opp-title { font-size: 13.5px; }
+    .opp-meta { font-size: 12px; margin-top: 2px; }
+    .go { font-size: 15px; padding: 13px 12px; }
+    .again { font-size: 15px; padding: 10px 12px; }
+    .close { width: 44px; height: 44px; }
+  }
   .result .card { margin: auto; }
-  .actions { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+  .actions { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
   .go {
     display: inline-block; text-decoration: none; background: var(--blue); color: var(--white);
-    font-size: 18px; padding: 16px 32px; width: 100%; max-width: 420px;
+    font-size: 18px; padding: 16px 24px; width: 100%;
   }
   .go:hover { background: var(--navy); }
-  .again { background: transparent; color: var(--blue); font-size: 17px; padding: 12px 24px; border: 3px solid var(--blue); }
+  .again { background: transparent; color: var(--blue); font-size: 17px; padding: 12px 24px; border: 3px solid var(--blue); width: 100%; }
   .again:hover { background: rgba(57,80,244,.08); }
   .close {
     position: absolute; top: 0; right: 0; width: 52px; height: 52px; border: 0; border-radius: 0;
@@ -212,7 +235,7 @@
         <ul id="r-opps-list"></ul>
       </section>
       <div class="actions">
-        <a class="btn go" id="r-go" href="https://platforma.volunteer.country/events" target="_blank" rel="noopener">Усі можливості напряму на Платформі</a>
+        <a class="btn go" id="r-go" href="https://platforma.volunteer.country/events" target="_blank" rel="noopener">Усі можливості на Платформі</a>
         <button class="btn again" id="r-again" type="button">Спробувати ще раз</button>
       </div>
     </div>
@@ -525,8 +548,7 @@ async function renderOpps(slug) {
     const body = document.createElement("span");
     const t = document.createElement("span"); t.className = "opp-title"; t.textContent = o.title;
     const m = document.createElement("span"); m.className = "opp-meta";
-    m.textContent = [o.org, [o.place, until(o.dates)].filter(Boolean).join(", ")].filter(Boolean).join("\n");
-    m.style.whiteSpace = "pre-line";
+    m.textContent = [o.org, o.place, until(o.dates)].filter(Boolean).join(", ");
     body.append(t, m); a.append(pic, body); li.append(a); ul.append(li);
   }
   box.hidden = false;
@@ -584,13 +606,13 @@ document.getElementById("r-share").addEventListener("click", async () => {
   if (!file) { note.textContent = "Не вдалося зібрати картинку, спробуйте ще раз"; return; }
   const text = `Мій напрям волонтерства — ${DIRECTIONS[chosen.i][0]}. ${IG}`;
   if (navigator.canShare && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], text }); note.textContent = "Позначте " + IG + " у сторіз"; }
+    try { await navigator.share({ files: [file], text }); note.textContent = ""; }
     catch (e) { if (e.name !== "AbortError") note.textContent = "Не вийшло поділитися, картинку можна зберегти"; }
     return;
   }
   const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = file.name;
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-  note.textContent = "Картинку збережено. Додайте її в сторіз і позначте " + IG;
+  note.textContent = "Картинку збережено";
 });
 
 function showResult() {
