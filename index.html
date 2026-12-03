@@ -534,6 +534,14 @@ const TYPE_SLUGS = ["dopomoga-zaxisnikam", "reguliarne-volonterstvo", "onlain-vo
   "vidbudova", "osvita-ta-nauka", "sportivne-volonterstvo", "psixologicna-dopomoga", "kultura-ta-mistectvo",
   "ekologiia", "zoozaxist", "perekladi-ta-zurnalistika", "miznarodne-volonterstvo", "donorstvo-krovi", "pravozaxist"];
 const oppsData = fetch("assets/opportunities.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null);
+// UTM за «UTM-схемою» ВП (Метрики ВП / UTM-схема.md): лише на посилання на Платформу
+const UTM = { utm_source: "volunteer-day", utm_medium: "landing", utm_campaign: "volunteer-day-2026" };
+function withUtm(url, slug) {
+  const u = new URL(url);
+  for (const [k, v] of Object.entries(UTM)) u.searchParams.set(k, v);
+  if (slug) u.searchParams.set("utm_content", slug);
+  return u.toString();
+}
 const until = d => { const m = (d || "").match(/-\s*(\d{1,2}\s+\S+)/); return m ? "до " + m[1] : ""; };
 async function renderOpps(slug) {
   const box = document.getElementById("r-opps"), ul = document.getElementById("r-opps-list");
@@ -542,7 +550,7 @@ async function renderOpps(slug) {
   if (!list.length) return;                          // немає даних — лишається кнопка на всі можливості
   for (const o of list) {
     const li = document.createElement("li"), a = document.createElement("a");
-    a.href = o.url; a.target = "_blank"; a.rel = "noopener";
+    a.href = withUtm(o.url, slug); a.target = "_blank"; a.rel = "noopener";
     const pic = document.createElement("span"); pic.className = "opp-pic"; pic.setAttribute("aria-hidden", "true");
     if (o.image) pic.style.backgroundImage = `url("${o.image.replace(/"/g, "%22")}")`;
     const body = document.createElement("span");
@@ -624,7 +632,7 @@ function showResult() {
   rb.style.background = chosen.color;
   document.getElementById("r-icon").src = ICONS[chosen.i];
   const slug = TYPE_SLUGS[chosen.i];
-  document.getElementById("r-go").href = "https://platforma.volunteer.country/events?tags%5B%5D=" + slug;
+  document.getElementById("r-go").href = withUtm("https://platforma.volunteer.country/events?tags%5B%5D=" + slug, slug);
   renderOpps(slug);
   shareFile = null; document.getElementById("r-share-note").textContent = "";
   const forI = chosen.i; makeStory(chosen.i, chosen.color).then(f => { if (chosen.i === forI) shareFile = f; });
