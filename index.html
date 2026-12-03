@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath fill=%22%23FDDA24%22 d=%22M16 29C8 23 2 18 2 11a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 7-6 12-14 18z%22/%3E%3C/svg%3E">
+<!-- Google Tag Manager -->
+<script>window.dataLayer = window.dataLayer || []; dataLayer.push({ landing: "volunteer_day" });</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KF9XHWWC');</script>
+<!-- End Google Tag Manager -->
 <title>День волонтера — УВС</title>
 <meta name="description" content="5 грудня — Міжнародний день волонтера. Дізнайтеся, який напрям волонтерства вам обрати.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -190,6 +194,9 @@
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KF9XHWWC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
   <img class="tile tile-tl" src="assets/Group 502.svg" alt="">
   <img class="tile tile-bl" src="assets/Group 599.svg" alt="">
   <img class="tile tile-br" src="assets/Group 591.svg" alt="">
@@ -242,20 +249,11 @@
   </div>
 
 <script>
-/* ---------- Google Analytics 4: спільний ресурс «Лендинги УВС» ----------
-   Один ідентифікатор потоку на всі лендинги; кожен лендинг підписується параметром landing.
-   Вставте G-… у GA_ID. Поки порожньо — нічого не вантажиться й не надсилається. */
-const GA_ID = "";
+/* ---------- Аналітика: GTM-контейнер лендингів УВС (у ньому GA4 «Лендинги УВС», G-2Y6CC1KNY6) ----------
+   Кожен лендинг підписується параметром landing; події йдуть у dataLayer. */
 const LANDING = "volunteer_day";
-function track(name, params) { if (window.gtag) gtag("event", name, Object.assign({ landing: LANDING }, params)); }
-if (GA_ID) {
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function () { dataLayer.push(arguments); };
-  gtag("js", new Date());
-  gtag("config", GA_ID, { landing: LANDING });
-  const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
-  document.head.append(s);
-}
+window.dataLayer = window.dataLayer || [];
+function track(name, params) { dataLayer.push(Object.assign({ event: name, landing: LANDING }, params)); }
 // Тексти — з ТЗ. Виправлено два місця: «Діліться знаннями» (було «Діліться зі знаннями»)
 // і «обмінюйтеся досвідом» (було «обмінюйся» — ми комунікуємо на «ви»).
 const DIRECTIONS = [
