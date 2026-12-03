@@ -535,11 +535,11 @@ const TYPE_SLUGS = ["dopomoga-zaxisnikam", "reguliarne-volonterstvo", "onlain-vo
   "ekologiia", "zoozaxist", "perekladi-ta-zurnalistika", "miznarodne-volonterstvo", "donorstvo-krovi", "pravozaxist"];
 const oppsData = fetch("assets/opportunities.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null);
 // UTM за «UTM-схемою» ВП (Метрики ВП / UTM-схема.md): лише на посилання на Платформу
-const UTM = { utm_source: "volunteer-day", utm_medium: "landing", utm_campaign: "volunteer-day-2026" };
+const UTM = { utm_source: "volunteer_day", utm_medium: "landing", utm_campaign: "volunteer_day_2026" };
 function withUtm(url, slug) {
   const u = new URL(url);
   for (const [k, v] of Object.entries(UTM)) u.searchParams.set(k, v);
-  if (slug) u.searchParams.set("utm_content", slug);
+  if (slug) u.searchParams.set("utm_content", slug.replace(/-/g, "_"));   // за схемою — підкреслення
   return u.toString();
 }
 const until = d => { const m = (d || "").match(/-\s*(\d{1,2}\s+\S+)/); return m ? "до " + m[1] : ""; };
