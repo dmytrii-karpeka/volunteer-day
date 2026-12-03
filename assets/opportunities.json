@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:20Z",
+ "updated": "2026-12-03T15:08Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -81,12 +81,12 @@
   ],
   "socialne-volonterstvo": [
    {
-    "title": "Долучайтеся до команди БФ «Старенькі» у ролі координатора/-ки волонтерів у Києві",
-    "url": "https://platforma.volunteer.country/event/sukajemo-koordinatorkukoordinatora-volonteriv-v-kijevi",
-    "org": "БО БФ «Старенькі»",
-    "dates": "3 червня 2026 - 3 червня 2027",
-    "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10526/0ff392d17f6ac09e21fb8b6bf2dd96bf3b65348b.jpg"
+    "title": "Долучайтеся до зимового кемпу фонду «Таблеточки» у ролі волонтера/-ки",
+    "url": "https://platforma.volunteer.country/event/zimovii-kemp-dlia-pidopicnix-fondu-tabletocki",
+    "org": "Благодійний Фонд «Таблеточки»",
+    "dates": "4 січня 2027 - 8 січня 2027",
+    "place": "Львів",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10930/a99e601688461bb4cc3628881f16f60909899471.png"
    },
    {
     "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
@@ -97,12 +97,12 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
    },
    {
-    "title": "Долучайтеся до інтерактивної локації від Музею в темряві на «Мʼяке місто»",
-    "url": "https://platforma.volunteer.country/event/interaktivna-lokaciia-vid-muzeiu-v-temriavi-na-miake-misto-kiyiv",
-    "org": "Фундація 03:00",
-    "dates": "5 грудня 2026 - 5 грудня 2026",
-    "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10934/097d8bc9cafa253ce0c7629a4337dcf9f1f8fabc.png"
+    "title": "Приєднуйтеся до команди TourniCAT у ролі грантрайтера/-ки",
+    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-komandi-tournicat-u-roli-grantraitera-ki",
+    "org": "TourniCAT",
+    "dates": "15 липня 2026 - 15 липня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10620/d07829596c3c47e9862dda24a1270c35137552a3.png"
    }
   ],
   "vidbudova": [
