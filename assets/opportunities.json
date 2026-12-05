@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:57Z",
+ "updated": "2026-12-05T07:58Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -55,13 +55,31 @@
   ],
   "onlain-volonterstvo": [
    {
-    "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-fokus-grupi-pro-pidlitkove-volonterstvo-vid-ukrayinskoyi-volonterskoyi-sluzbi",
-    "org": "Українська Волонтерська Служба",
-    "dates": "6 листопада 2026 - 3 грудня 2026",
+    "title": "Приєднуйтеся до команди TourniCAT у ролі грантрайтера/-ки",
+    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-komandi-tournicat-u-roli-grantraitera-ki",
+    "org": "TourniCAT",
+    "dates": "15 липня 2026 - 15 липня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10620/d07829596c3c47e9862dda24a1270c35137552a3.png"
    },
+   {
+    "title": "Допомагайте створювати платформу «Бувало», що об'єднує людей",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-buvalo-stvoriui-platformu-shho-objednuje-liudei",
+    "org": "Buvalo",
+    "dates": "23 листопада 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10918/edfe5680295d143e77b8cc430f0f34732fa1f0f3.jpg"
+   },
+   {
+    "title": "Долучайтеся до команди ГО «Платформа демократичної освіти» як SMM-волонтер/-ка",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-komandi-molodiznoyi-go-iak-smm-volonter-ka",
+    "org": "Платформа Демократичної Освіти",
+    "dates": "24 листопада 2026 - 28 лютого 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10909/66a7dea1935a8cc2c8bb7e8028baf7f37e1de48e.png"
+   }
+  ],
+  "socialne-volonterstvo": [
    {
     "title": "Приєднуйтеся до команди TourniCAT у ролі грантрайтера/-ки",
     "url": "https://platforma.volunteer.country/event/prijednuitesia-do-komandi-tournicat-u-roli-grantraitera-ki",
@@ -77,32 +95,14 @@
     "dates": "23 листопада 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10918/edfe5680295d143e77b8cc430f0f34732fa1f0f3.jpg"
-   }
-  ],
-  "socialne-volonterstvo": [
-   {
-    "title": "Долучайтеся до зимового кемпу фонду «Таблеточки» у ролі волонтера/-ки",
-    "url": "https://platforma.volunteer.country/event/zimovii-kemp-dlia-pidopicnix-fondu-tabletocki",
-    "org": "Благодійний Фонд «Таблеточки»",
-    "dates": "4 січня 2027 - 8 січня 2027",
-    "place": "Львів",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10930/a99e601688461bb4cc3628881f16f60909899471.png"
    },
    {
-    "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-fokus-grupi-pro-pidlitkove-volonterstvo-vid-ukrayinskoyi-volonterskoyi-sluzbi",
-    "org": "Українська Волонтерська Служба",
-    "dates": "6 листопада 2026 - 3 грудня 2026",
+    "title": "Ставайте менеджером/-кою з підтримки батьків та репетиторів/-ок в організації Luminova Kids",
+    "url": "https://platforma.volunteer.country/event/stavaite-menedzerom-koiu-po-roboti-z-batkami-ta-repetitorami-kami-v-organizaciyi-luminova-kids",
+    "org": "Luminova Kids",
+    "dates": "4 грудня 2026 - 31 травня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
-   },
-   {
-    "title": "Приєднуйтеся до команди TourniCAT у ролі грантрайтера/-ки",
-    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-komandi-tournicat-u-roli-grantraitera-ki",
-    "org": "TourniCAT",
-    "dates": "15 липня 2026 - 15 липня 2027",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10620/d07829596c3c47e9862dda24a1270c35137552a3.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10939/0bab1c5104de398892bf439609a53eb73c6c5fdc.png"
    }
   ],
   "vidbudova": [
