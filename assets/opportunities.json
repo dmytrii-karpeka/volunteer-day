@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:27Z",
+ "updated": "2026-12-08T02:13Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -55,6 +55,14 @@
   ],
   "onlain-volonterstvo": [
    {
+    "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-fokus-grupi-pro-pidlitkove-volonterstvo-vid-ukrayinskoyi-volonterskoyi-sluzbi",
+    "org": "Українська Волонтерська Служба",
+    "dates": "6 листопада 2026 - 10 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
+   },
+   {
     "title": "Ставайте волонтером/-кою в UBMDR",
     "url": "https://platforma.volunteer.country/event/stan-volonterom-ubmdr-ricna-programa-cerguvannia-v-oxmatditi-abo-dopomoga-na-podiiax",
     "org": "Український реєстр донорів кісткового мозку (UBMDR)",
@@ -69,18 +77,18 @@
     "dates": "4 грудня 2026 - 31 травня 2027",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10939/0bab1c5104de398892bf439609a53eb73c6c5fdc.png"
-   },
-   {
-    "title": "Долучайтеся до БФ «Сила для Сильних» у ролі HR-менеджера/-ки",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-hr-menedzera-menedzerki",
-    "org": "Благодійний фонд «Сила для Сильних»",
-    "dates": "19 листопада 2026 - 15 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10901/44881d140ca85b080b30817b994e0c51865a8620.png"
    }
   ],
   "socialne-volonterstvo": [
    {
+    "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-fokus-grupi-pro-pidlitkove-volonterstvo-vid-ukrayinskoyi-volonterskoyi-sluzbi",
+    "org": "Українська Волонтерська Служба",
+    "dates": "6 листопада 2026 - 10 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
+   },
+   {
     "title": "Ставайте менеджером/-кою з підтримки батьків та репетиторів/-ок в організації Luminova Kids",
     "url": "https://platforma.volunteer.country/event/stavaite-menedzerom-koiu-po-roboti-z-batkami-ta-repetitorami-kami-v-organizaciyi-luminova-kids",
     "org": "Luminova Kids",
@@ -95,14 +103,6 @@
     "dates": "10 листопада 2026 - 15 грудня 2026",
     "place": "10 листопада 2026 - 15 грудня 2026",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10872/4c9a6f603340a07914e7067bb573d26de6018af0.png"
-   },
-   {
-    "title": "Долучайтеся до БФ «Сила для Сильних» у ролі HR-спеціаліста/-ки з розвитку спільноти",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-hr-specialista-ki-z-rozvitku-spilnoti",
-    "org": "Благодійний фонд «Сила для Сильних»",
-    "dates": "16 листопада 2026 - 16 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10885/65547d809992d1cc032b6ca6e3cf2ca6d20c103a.png"
    }
   ],
   "vidbudova": [
@@ -203,14 +203,6 @@
   ],
   "kultura-ta-mistectvo": [
    {
-    "title": "Долучайтеся до VIII фестивалю «Дні есеїстики» у ролі волонтера/-ки",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-viii-festivaliu-dni-eseyistiki-u-mezax-premiyi-imeni-iuriia-sevelyova",
-    "org": "Український ПЕН",
-    "dates": "10 грудня 2026 - 12 грудня 2026",
-    "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10935/76342b8f050efb12daf5132ef2e65dbd524ad943.png"
-   },
-   {
     "title": "Ставайте керівником/-цею медіавідділу Volosvita",
     "url": "https://platforma.volunteer.country/event/stavaite-kerivnikom-mediaviddilu-volosvita",
     "org": "VOLOSVITA",
@@ -225,6 +217,14 @@
     "dates": "24 травня 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
+   },
+   {
+    "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
+    "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
+    "org": "Victory Beats",
+    "dates": "26 лютого 2026 - 31 грудня 2026",
+    "place": "26 лютого 2026 - 31 грудня 2026",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
    }
   ],
   "ekologiia": [
