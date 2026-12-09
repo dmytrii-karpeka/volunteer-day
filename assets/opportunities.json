@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:41Z",
+ "updated": "2026-12-09T11:37Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -151,14 +151,6 @@
   ],
   "sportivne-volonterstvo": [
    {
-    "title": "Ставайте волонтером/-кою на Kordon Race 2026 Winter — забіг з перешкодами",
-    "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-na-kordon-race-2026-winter-zabig-z-pereskodami",
-    "org": "ГО \"KORDON RACE\"",
-    "dates": "12 грудня 2026 - 12 грудня 2026",
-    "place": "Львів",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10891/2243970dcde1d2f65ecb46f4c6b1ce85be92db27.jpg"
-   },
-   {
     "title": "Долучайтеся до автоволонтерства у «Домі дружби» разом зі «Спільнотою святого Егідія»",
     "url": "https://platforma.volunteer.country/event/sukajemo-vodiyiv-ta-vantaznikiv-dlia-dopomogi-v-domi-druzbi",
     "org": "Молодь за мир",
@@ -173,6 +165,14 @@
     "dates": "3 листопада 2026 - 31 січня 2027",
     "place": "Одеса",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10860/8f24588c9152b778f351a909c70a617bcf5e0c61.png"
+   },
+   {
+    "title": "Долучайтеся до автоволонтерства у «Домі дружби» разом зі «Спільнотою святого Егідія»",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-avtovolonterstva-u-domi-druzbi-razom-zi-spilnotoiu-sviatogo-egidiia",
+    "org": "Спільнота святого Егідія",
+    "dates": "2 березня 2026 - 2 березня 2027",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10301/becdec540b8bc9f36993caebaa2b3d231d3a7527.JPG"
    }
   ],
   "psixologicna-dopomoga": [
