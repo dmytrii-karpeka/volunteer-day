@@ -1,15 +1,7 @@
 {
- "updated": "2026-12-12T09:43Z",
+ "updated": "2026-12-13T04:37Z",
  "types": {
   "dopomoga-zaxisnikam": [
-   {
-    "title": "Долучайтеся до команди різдвяного фестивалю «КУТЯ» у ролі волонтера/-ки",
-    "url": "https://platforma.volunteer.country/event/rizdvianii-fest-kutia",
-    "org": "Treble Clef",
-    "dates": "18 грудня 2026 - 18 грудня 2026",
-    "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10953/e73141e32cb98c27a113a750abb4f114bb0c5916.png"
-   },
    {
     "title": "Долучайтеся до БФ «Сила для Сильних» у ролі HR-менеджера/-ки",
     "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-hr-menedzera-menedzerki",
@@ -25,6 +17,14 @@
     "dates": "27 липня 2026 - 31 грудня 2026",
     "place": "Львів",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10651/2b04feda119a5818b6ab3839ff4b059beec3caaa.png"
+   },
+   {
+    "title": "Допомагайте плести маскувальні сітки з «Вузликом Допомоги»",
+    "url": "https://platforma.volunteer.country/event/dopomagaite-plesti-maskuvalni-sitki-z-vuzlikom-dopomogi",
+    "org": "Вузлик Допомоги",
+    "dates": "29 січня 2025 - 31 грудня 2026",
+    "place": "Дніпро",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9349/653dcfbb00223e27e08a17faaf8a7074fc91b9c1.png"
    }
   ],
   "reguliarne-volonterstvo": [
@@ -81,14 +81,6 @@
   ],
   "socialne-volonterstvo": [
    {
-    "title": "Долучайтеся до команди різдвяного фестивалю «КУТЯ» у ролі волонтера/-ки",
-    "url": "https://platforma.volunteer.country/event/rizdvianii-fest-kutia",
-    "org": "Treble Clef",
-    "dates": "18 грудня 2026 - 18 грудня 2026",
-    "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10953/e73141e32cb98c27a113a750abb4f114bb0c5916.png"
-   },
-   {
     "title": "Долучайтеся до створення освітнього проєкту GOV4U у ролі волонтера/-ки",
     "url": "https://platforma.volunteer.country/event/sukajemo-iniciativnix-volonteriv-u-komandu-stvorennia-osvitnyogo-projektu",
     "org": "GOV4U",
@@ -103,6 +95,14 @@
     "dates": "16 листопада 2026 - 16 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10885/65547d809992d1cc032b6ca6e3cf2ca6d20c103a.png"
+   },
+   {
+    "title": "Долучайтеся до ініціативи Life Above All у ролі вебдизайнера/-ки",
+    "url": "https://platforma.volunteer.country/event/sukajemo-vebdizainera-ku-dlia-life-above-all",
+    "org": "Life Above All",
+    "dates": "17 листопада 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10893/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
    }
   ],
   "vidbudova": [
@@ -211,14 +211,6 @@
   ],
   "kultura-ta-mistectvo": [
    {
-    "title": "Долучайтеся до команди різдвяного фестивалю «КУТЯ» у ролі волонтера/-ки",
-    "url": "https://platforma.volunteer.country/event/rizdvianii-fest-kutia",
-    "org": "Treble Clef",
-    "dates": "18 грудня 2026 - 18 грудня 2026",
-    "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10953/e73141e32cb98c27a113a750abb4f114bb0c5916.png"
-   },
-   {
     "title": "Ставайте волонтером/-кою на церемонії Премії імені Юрія Шевельова 2026",
     "url": "https://platforma.volunteer.country/event/volonterstvo-na-ceremoniyi-premiyi-imeni-iuriia-sevelyova-2026",
     "org": "Український ПЕН",
@@ -233,6 +225,14 @@
     "dates": "24 листопада 2026 - 29 лютого 2028",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10922/3ad6d4c277816eb504ad9a4a79e17a9608bbe411.jpg"
+   },
+   {
+    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
+    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
+    "org": "Max Sir International Film Festival",
+    "dates": "24 травня 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
    }
   ],
   "ekologiia": [
