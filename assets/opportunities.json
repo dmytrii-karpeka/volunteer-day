@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:11Z",
+ "updated": "2026-12-17T06:01Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -29,14 +29,6 @@
   ],
   "reguliarne-volonterstvo": [
    {
-    "title": "Долучайтеся до ініціативи Life Above All у ролі вебдизайнера/-ки",
-    "url": "https://platforma.volunteer.country/event/sukajemo-vebdizainera-ku-dlia-life-above-all",
-    "org": "Life Above All",
-    "dates": "17 листопада 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10893/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
-   },
-   {
     "title": "Долучайтеся до БФ «Сила для Сильних» у ролі помічника/-ці проєктного менеджера",
     "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-pomicnika-ci-projektnogo-menedzera-partnerstva-ta-komunikaciyi",
     "org": "Благодійний фонд «Сила для Сильних»",
@@ -45,31 +37,23 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10842/ebb1569ce309378c579a3f3759abe84541ac376f.png"
    },
    {
-    "title": "Ставайте керівником/-цею медіавідділу Volosvita",
-    "url": "https://platforma.volunteer.country/event/stavaite-kerivnikom-mediaviddilu-volosvita",
+    "title": "Ставайте операційним координатором/-кою Volosvita",
+    "url": "https://platforma.volunteer.country/event/stavaite-operaciinim-koordinatorom-volosvita",
     "org": "VOLOSVITA",
     "dates": "24 листопада 2026 - 29 лютого 2028",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10922/3ad6d4c277816eb504ad9a4a79e17a9608bbe411.jpg"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10921/97373739b242cbeec08a6f9ce83fceaf23106831.jpg"
+   },
+   {
+    "title": "Приєднуйтеся до команди ГО \"Інститут політичних студій\" у ролі фандрейзера(-ки)",
+    "url": "https://platforma.volunteer.country/event/sukajemo-v-svoiu-komandu-fandreizera-ku",
+    "org": "Інститут політичних студій",
+    "dates": "27 вересня 2025 - 24 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9964/73e030504b54adcf294b4e78483626557274b4bc.png"
    }
   ],
   "onlain-volonterstvo": [
-   {
-    "title": "Долучайтеся до ініціативи Life Above All у ролі вебдизайнера/-ки",
-    "url": "https://platforma.volunteer.country/event/sukajemo-vebdizainera-ku-dlia-life-above-all",
-    "org": "Life Above All",
-    "dates": "17 листопада 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10893/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
-   },
-   {
-    "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-fokus-grupi-pro-pidlitkove-volonterstvo-vid-ukrayinskoyi-volonterskoyi-sluzbi",
-    "org": "Українська Волонтерська Служба",
-    "dates": "6 листопада 2026 - 17 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
-   },
    {
     "title": "Модеруйте розмовні клуби англійської мови з іноземними волонтерами",
     "url": "https://platforma.volunteer.country/event/posuk-volonteriv-dlia-moderaciyi-rozmovnix-klubiv-angliiskoyi-movi-z-volonterami",
@@ -77,24 +61,6 @@
     "dates": "15 березня 2026 - 20 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10326/71cd9a2935449ed393bafdb82ffa0b6d0342d983.png"
-   }
-  ],
-  "socialne-volonterstvo": [
-   {
-    "title": "Долучайтеся до фокус-групи про підліткове волонтерство від Української Волонтерської Служби",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-fokus-grupi-pro-pidlitkove-volonterstvo-vid-ukrayinskoyi-volonterskoyi-sluzbi",
-    "org": "Українська Волонтерська Служба",
-    "dates": "6 листопада 2026 - 17 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10866/5ac904708886d0839c9a72d6f993e4679af1b4ca.png"
-   },
-   {
-    "title": "Долучайтеся до ініціативи Life Above All у ролі вебдизайнера/-ки",
-    "url": "https://platforma.volunteer.country/event/sukajemo-vebdizainera-ku-dlia-life-above-all",
-    "org": "Life Above All",
-    "dates": "17 листопада 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10893/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
    },
    {
     "title": "Долучайтеся до БФ «Сила для Сильних» у ролі помічника/-ці проєктного менеджера",
@@ -103,6 +69,40 @@
     "dates": "21 жовтня 2026 - 21 грудня 2026",
     "place": "Дніпро",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10842/ebb1569ce309378c579a3f3759abe84541ac376f.png"
+   },
+   {
+    "title": "Ставайте операційним координатором/-кою Volosvita",
+    "url": "https://platforma.volunteer.country/event/stavaite-operaciinim-koordinatorom-volosvita",
+    "org": "VOLOSVITA",
+    "dates": "24 листопада 2026 - 29 лютого 2028",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10921/97373739b242cbeec08a6f9ce83fceaf23106831.jpg"
+   }
+  ],
+  "socialne-volonterstvo": [
+   {
+    "title": "Долучайтеся до БФ «Сила для Сильних» у ролі помічника/-ці проєктного менеджера",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-bf-sila-dlia-silnix-u-roli-pomicnika-ci-projektnogo-menedzera-partnerstva-ta-komunikaciyi",
+    "org": "Благодійний фонд «Сила для Сильних»",
+    "dates": "21 жовтня 2026 - 21 грудня 2026",
+    "place": "Дніпро",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10842/ebb1569ce309378c579a3f3759abe84541ac376f.png"
+   },
+   {
+    "title": "Долучайтеся до команди Volosvita у ролі HR-менеджера/-ки",
+    "url": "https://platforma.volunteer.country/event/stavaite-hr-menedzerom-volosvita",
+    "org": "VOLOSVITA",
+    "dates": "24 листопада 2026 - 29 лютого 2028",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10923/3ad6d4c277816eb504ad9a4a79e17a9608bbe411.jpg"
+   },
+   {
+    "title": "Приєднуйтеся до команди ГО \"Інститут політичних студій\" у ролі фандрейзера(-ки)",
+    "url": "https://platforma.volunteer.country/event/sukajemo-v-svoiu-komandu-fandreizera-ku",
+    "org": "Інститут політичних студій",
+    "dates": "27 вересня 2025 - 24 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9964/73e030504b54adcf294b4e78483626557274b4bc.png"
    }
   ],
   "vidbudova": [
