@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:09Z",
+ "updated": "2026-12-25T06:19Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -29,14 +29,6 @@
   ],
   "reguliarne-volonterstvo": [
    {
-    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
-    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
-    "org": "Max Sir International Film Festival",
-    "dates": "24 травня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
-   },
-   {
     "title": "Ставайте викладачем/-кою у SpaceHubUA",
     "url": "https://platforma.volunteer.country/event/stavaite-vikladacem-volonterom-koiu-v-spacehubua",
     "org": "Громадська організація \"СПЕЙС ХАБ ЮА\"",
@@ -51,17 +43,17 @@
     "dates": "26 лютого 2026 - 31 грудня 2026",
     "place": "26 лютого 2026 - 31 грудня 2026",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
+   },
+   {
+    "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
+    "url": "https://platforma.volunteer.country/event/social-media-manager",
+    "org": "European Action for Ukraine",
+    "dates": "1 січня 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10171/372447983fcbfb52428517e41ae3a8cafcb49149.png"
    }
   ],
   "onlain-volonterstvo": [
-   {
-    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
-    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
-    "org": "Max Sir International Film Festival",
-    "dates": "24 травня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
-   },
    {
     "title": "Ставайте викладачем/-кою у SpaceHubUA",
     "url": "https://platforma.volunteer.country/event/stavaite-vikladacem-volonterom-koiu-v-spacehubua",
@@ -77,6 +69,14 @@
     "dates": "4 лютого 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10240/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+   },
+   {
+    "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
+    "url": "https://platforma.volunteer.country/event/social-media-manager",
+    "org": "European Action for Ukraine",
+    "dates": "1 січня 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10171/372447983fcbfb52428517e41ae3a8cafcb49149.png"
    }
   ],
   "socialne-volonterstvo": [
@@ -211,28 +211,28 @@
   ],
   "kultura-ta-mistectvo": [
    {
-    "title": "Долучайтеся до команди волонтерів/-ок Різдвяної ходи",
-    "url": "https://platforma.volunteer.country/event/dolucitisia-do-komandi-volonteriv-rizdvianoyi-xodi",
-    "org": "Sports_volunteer",
-    "dates": "25 грудня 2026 - 25 грудня 2026",
-    "place": "25 грудня 2026 - 25 грудня 2026",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10980/8e199d0de04290e20d18d6e158ca42513c0cf3cf.jpg"
-   },
-   {
-    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
-    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
-    "org": "Max Sir International Film Festival",
-    "dates": "24 травня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
-   },
-   {
     "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
     "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
     "org": "Victory Beats",
     "dates": "26 лютого 2026 - 31 грудня 2026",
     "place": "26 лютого 2026 - 31 грудня 2026",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
+   },
+   {
+    "title": "Долучайтеся до медіакоманди проєкту UPGRADE",
+    "url": "https://platforma.volunteer.country/event/volonterstvo-v-mediakomandi-upgrade-smm-dizain-ta-stvorennia-kontentu",
+    "org": "UPGRADE",
+    "dates": "1 вересня 2026 - 31 травня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10938/4cb1293c88fde1774e908f3f3c22e20cacc5c5d8.jpg"
+   },
+   {
+    "title": "Ставайте волонтером/-кою на Різдво 2026",
+    "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-na-rizdvo-2026-stvorit-sviato-dlia-tix-xto-naibilse-cekaje-na-teplo",
+    "org": "Молодь за мир",
+    "dates": "10 грудня 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10946/c34b97f41648e8f86c4a3183dc34d5e78992ac5a.jpg"
    }
   ],
   "ekologiia": [
@@ -289,14 +289,6 @@
   ],
   "perekladi-ta-zurnalistika": [
    {
-    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
-    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
-    "org": "Max Sir International Film Festival",
-    "dates": "24 травня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
-   },
-   {
     "title": "Приєднуйтеся до команди BlaBla_English_UA у ролі PR-менеджера(-ки)",
     "url": "https://platforma.volunteer.country/event/pr-menedzer-u-volontersku-komandu-blabla-english-ua",
     "org": "BlaBla_English_UA",
@@ -311,17 +303,17 @@
     "dates": "4 червня 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10528/3dd5d239e538fa253036b38b2b3e067df71b7f1f.jpg"
+   },
+   {
+    "title": "Будуйте стратегію медіа-впливу разом з ГО «М'яка сила»",
+    "url": "https://platforma.volunteer.country/event/buduite-strategiiu-media-vplivu-razom-z-go-miaka-sila",
+    "org": "Громадська організація \"М'яка Сила\"",
+    "dates": "2 лютого 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10227/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
    }
   ],
   "miznarodne-volonterstvo": [
-   {
-    "title": "Ставайте волонтером/-кою міжнародних культурних проєктів",
-    "url": "https://platforma.volunteer.country/event/volonter-miznarodnix-kulturnix-projektiv",
-    "org": "Max Sir International Film Festival",
-    "dates": "24 травня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10507/52a3dc26e35a73b34f5c40255881f3fd45590a5c.jpg"
-   },
    {
     "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
     "url": "https://platforma.volunteer.country/event/social-media-manager",
@@ -337,6 +329,14 @@
     "dates": "11 вересня 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10761/e55c70c6cadd95cc73350bbce07f5a75c9b8aa07.png"
+   },
+   {
+    "title": "Приєднуйтеся до Health Heroes у ролі фахівця-медика",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-health-heroes-u-roli-faxivcia-medika",
+    "org": "Health Heroes",
+    "dates": "1 березня 2026 - 1 березня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10321/9dca36c064a7ec2f562caf79d7c549d4eed3f793.jpg"
    }
   ],
   "donorstvo-krovi": [
