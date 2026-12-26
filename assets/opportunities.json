@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:19Z",
+ "updated": "2026-12-26T06:06Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -29,12 +29,12 @@
   ],
   "reguliarne-volonterstvo": [
    {
-    "title": "Ставайте викладачем/-кою у SpaceHubUA",
-    "url": "https://platforma.volunteer.country/event/stavaite-vikladacem-volonterom-koiu-v-spacehubua",
+    "title": "Долучайтеся до SpaceHubUA у ролі SMM-менеджера/-ки",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-komandi-spacehub-u-roli-smm-menedzera-ki",
     "org": "Громадська організація \"СПЕЙС ХАБ ЮА\"",
-    "dates": "11 грудня 2026 - 26 грудня 2026",
+    "dates": "18 грудня 2026 - 27 грудня 2026",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10967/ad20f20020a9be65bc9419fc93cd4e1650b149e1.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10977/ad20f20020a9be65bc9419fc93cd4e1650b149e1.png"
    },
    {
     "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
@@ -55,12 +55,12 @@
   ],
   "onlain-volonterstvo": [
    {
-    "title": "Ставайте викладачем/-кою у SpaceHubUA",
-    "url": "https://platforma.volunteer.country/event/stavaite-vikladacem-volonterom-koiu-v-spacehubua",
+    "title": "Долучайтеся до SpaceHubUA у ролі SMM-менеджера/-ки",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-komandi-spacehub-u-roli-smm-menedzera-ki",
     "org": "Громадська організація \"СПЕЙС ХАБ ЮА\"",
-    "dates": "11 грудня 2026 - 26 грудня 2026",
+    "dates": "18 грудня 2026 - 27 грудня 2026",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10967/ad20f20020a9be65bc9419fc93cd4e1650b149e1.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10977/ad20f20020a9be65bc9419fc93cd4e1650b149e1.png"
    },
    {
     "title": "Ставайте проєктним менеджером(-кою) разом з ГО \"М'яка Сила\"",
@@ -133,20 +133,12 @@
   ],
   "osvita-ta-nauka": [
    {
-    "title": "Ставайте викладачем/-кою у SpaceHubUA",
-    "url": "https://platforma.volunteer.country/event/stavaite-vikladacem-volonterom-koiu-v-spacehubua",
-    "org": "Громадська організація \"СПЕЙС ХАБ ЮА\"",
-    "dates": "11 грудня 2026 - 26 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10967/ad20f20020a9be65bc9419fc93cd4e1650b149e1.png"
-   },
-   {
-    "title": "Ставайте викладачем/-кою англійської для дітей разом з ГО «М'яка Сила»",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-go-miaka-sila-u-roli-vikladaca-angliiskoyi-movi-dlia-ditei",
+    "title": "Приєднуйтеся до ГО \"М'яка Сила\" у ролі бізнес-тренера(-ки)",
+    "url": "https://platforma.volunteer.country/event/prijednuites-do-go-miaka-sila-u-roli-biznes-trenerki",
     "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "3 березня 2026 - 31 грудня 2026",
+    "dates": "4 лютого 2026 - 31 грудня 2026",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10304/6b440388f58cc68c078d2dc64c3092c76209760d.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10239/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
    },
    {
     "title": "Долучайтеся до команди SPARK",
@@ -155,6 +147,14 @@
     "dates": "1 квітня 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10373/e27a1ac541e728b83c586a84008bec0050ebc443.png"
+   },
+   {
+    "title": "Ставайте волонтером(-кою) для проведення гуртків в сільському клубі",
+    "url": "https://platforma.volunteer.country/event/volonteri-dlia-provedennia-gurtkiv-v-silskomu-klubi-mikolayivska-oblast",
+    "org": "Михайлівський сільський клуб",
+    "dates": "10 січня 2026 - 31 грудня 2026",
+    "place": "Миколаїв",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10164/c02f2ede2bf59bfade013622d09dd5f6d60e90ab.png"
    }
   ],
   "sportivne-volonterstvo": [
