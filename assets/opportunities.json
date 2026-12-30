@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:05Z",
+ "updated": "2026-12-30T06:43Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -29,12 +29,12 @@
   ],
   "reguliarne-volonterstvo": [
    {
-    "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
-    "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
-    "org": "Victory Beats",
-    "dates": "26 лютого 2026 - 31 грудня 2026",
-    "place": "26 лютого 2026 - 31 грудня 2026",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
+    "title": "Долучайтеся до команди SPARK",
+    "url": "https://platforma.volunteer.country/event/komanda-spark-sukaje-pidsilennia",
+    "org": "ГО \"Молодіжна Організація СПАРК\"",
+    "dates": "1 квітня 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10373/e27a1ac541e728b83c586a84008bec0050ebc443.png"
    },
    {
     "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
@@ -185,14 +185,6 @@
   ],
   "psixologicna-dopomoga": [
    {
-    "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
-    "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
-    "org": "Victory Beats",
-    "dates": "26 лютого 2026 - 31 грудня 2026",
-    "place": "26 лютого 2026 - 31 грудня 2026",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
-   },
-   {
     "title": "Ставайте волонтером/-кою на Різдво 2026",
     "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-na-rizdvo-2026-stvorit-sviato-dlia-tix-xto-naibilse-cekaje-na-teplo",
     "org": "Молодь за мир",
@@ -207,16 +199,24 @@
     "dates": "2 лютого 2026 - 31 грудня 2026",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10230/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+   },
+   {
+    "title": "Приєднуйтеся до команди Українського Червоного Хреста м.Добропілля",
+    "url": "https://platforma.volunteer.country/event/sukajemo-molod-do-komandi-ukrayinskogo-cervonogo-xresta-mdobropillia",
+    "org": "ГО \"Добропільська МО ТЧХУ\"",
+    "dates": "18 листопада 2026 - 31 грудня 2026",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10896/4c3700e7c6e0b1aa1d04403d0f54990dd16accca.jpg"
    }
   ],
   "kultura-ta-mistectvo": [
    {
-    "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
-    "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
-    "org": "Victory Beats",
-    "dates": "26 лютого 2026 - 31 грудня 2026",
-    "place": "26 лютого 2026 - 31 грудня 2026",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
+    "title": "Долучайтеся до волонтерства у освітньо-реабілітаційному проєкті для дітей, що постраждали від війни",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-volonterstva-u-osvitnyo-reabilitaciinomu-projekti-dlia-ditei-shho-postrazdali-vid-viini",
+    "org": "Громадська організація \"Севен Філдс\"",
+    "dates": "7 вересня 2026 - 11 червня 2027",
+    "place": "Семиполки",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10742/51decfd40b813a3f8ecf0be58d8c0b1ecd6d3df4.png"
    },
    {
     "title": "Долучайтеся до медіакоманди проєкту UPGRADE",
@@ -341,14 +341,6 @@
   ],
   "donorstvo-krovi": [
    {
-    "title": "Долучайтеся до благодійного музичного проєкту Victory Beats",
-    "url": "https://platforma.volunteer.country/event/muzicna-terapiia",
-    "org": "Victory Beats",
-    "dates": "26 лютого 2026 - 31 грудня 2026",
-    "place": "26 лютого 2026 - 31 грудня 2026",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10282/526f7132c3eb7008e04f84fd60862353da986666.jpeg"
-   },
-   {
     "title": "Донорство крові у Хотині",
     "url": "https://platforma.volunteer.country/event/donorstvo-krovi-u-khotyni",
     "org": "Хотинська багатопрофільна лікарня",
@@ -363,6 +355,14 @@
     "dates": "13 червня 2026 - 10 січня 2027",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10566/1436300655b0138e46188ac698a08a64cca04710.jpg"
+   },
+   {
+    "title": "Ставайте волонтером/-кою проєкту #ПеремагаємоРазом від ГО «УМСА»",
+    "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-projektu-peremagajemorazom-vid-go-umsa",
+    "org": "ГО \"Українська Медична Студентська Асоціація\"",
+    "dates": "25 лютого 2026 - 25 лютого 2027",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10284/c516f9399c258f81721a671dd32cf898fa7d88c0.jpeg"
    }
   ],
   "pravozaxist": [
