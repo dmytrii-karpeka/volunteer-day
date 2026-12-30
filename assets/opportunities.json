@@ -1,108 +1,108 @@
 {
- "updated": "2026-12-30T06:43Z",
+ "updated": "2026-12-30T23:30Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
-    "title": "Допомагайте плести маскувальні сітки з «Вузликом Допомоги»",
-    "url": "https://platforma.volunteer.country/event/dopomagaite-plesti-maskuvalni-sitki-z-vuzlikom-dopomogi",
-    "org": "Вузлик Допомоги",
-    "dates": "29 січня 2025 - 31 грудня 2026",
-    "place": "Дніпро",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/9349/653dcfbb00223e27e08a17faaf8a7074fc91b9c1.png"
+    "title": "Допомагайте військовим після поранень і травм проходити ВЛК разом із фондом «Доступ»",
+    "url": "https://platforma.volunteer.country/event/volonterstvo-na-vlk-fond-dostup",
+    "org": "Благодійний фонд «Доступ»",
+    "dates": "2 листопада 2026",
+    "place": "Київ",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10858/74fb7953dba6dd4e927fd11a0ea03d7345eda8cd.jpg"
    },
    {
-    "title": "Долучайтеся до волонтерів/-ок Львівської Волонтерської Кухні",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-volonteriv-ok-lvivskoyi-volonterskoyi-kuxni",
-    "org": "Львівська Волонтерська Кухня",
-    "dates": "22 січня 2025 - 31 грудня 2026",
-    "place": "Львів",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/9327/e5e2b9b0b2b082d1c912f978a080e38005d299c0.png"
+    "title": "Долучайтеся до команди фонду цивільно-військової ефективності «Рій»",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-fondu-civilno-viiskovoyi-efektivnosti-rii",
+    "org": "Рій - фонд цивільно-військової ефективності",
+    "dates": "9 грудня 2026 - 9 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10947/87f9e2c49ed4313134fe29098d977991b7ecd3f4.png"
    },
    {
-    "title": "Ставайте волонтером/-кою у БФ «Сталева Нація»",
-    "url": "https://platforma.volunteer.country/event/blagodiinii-fond-staleva-naciia",
-    "org": "Благодійний фонд \"Сталева Нація\"",
-    "dates": "16 листопада 2026 - 31 грудня 2026",
-    "place": "Львів",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10882/bdaeb3438af47204c5076a4b48583d5cc0ae8627.jpg"
+    "title": "Долучайтеся до команди волонтерів/-ок Фонду Солідарності з Україною",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-volonteriv-ok-fondu-solidarnosti-z-ukrayinoiu45",
+    "org": "Фонд Солідарності з Україною",
+    "dates": "13 червня 2026 - 10 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10566/1436300655b0138e46188ac698a08a64cca04710.jpg"
    }
   ],
   "reguliarne-volonterstvo": [
    {
-    "title": "Долучайтеся до команди SPARK",
-    "url": "https://platforma.volunteer.country/event/komanda-spark-sukaje-pidsilennia",
-    "org": "ГО \"Молодіжна Організація СПАРК\"",
-    "dates": "1 квітня 2026 - 31 грудня 2026",
+    "title": "Долучайтеся до команди БФ «Незабутні» у ролі веброзробника/-ці для підтримки сайту",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-bf-nezabutni-iak-vebrozrobnik-cia-dlia-pidtrimki-saitu",
+    "org": "БО \"БФ \"Незабутні\"",
+    "dates": "15 травня 2026 - 31 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10373/e27a1ac541e728b83c586a84008bec0050ebc443.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10474/2d51b73b719c042065fe0bcf1d55b193b4946fcc.png"
    },
    {
-    "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
-    "url": "https://platforma.volunteer.country/event/social-media-manager",
-    "org": "European Action for Ukraine",
-    "dates": "1 січня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10171/372447983fcbfb52428517e41ae3a8cafcb49149.png"
+    "title": "Допомагайте роздавати їжу бідним і бездомним на вулиці з рухом \"Молодь за мир\"",
+    "url": "https://platforma.volunteer.country/event/sukajemo-pomicnikiv-shhobi-rozdavati-yizu-bidnim-i-bezdomnim-na",
+    "org": "Молодь за мир",
+    "dates": "23 квітня 2025",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9583/0c3918cc1a9b70ba561793d42a3880ce74023f58.jpg"
    },
    {
-    "title": "Допомагайте плести маскування для захисників з Печерськими котиками",
-    "url": "https://platforma.volunteer.country/event/dopomagait-plesti-maskuvannia-dlia-zaxisnikiv-z-pecerskimi-kotikami",
-    "org": "Печерськi Котики",
-    "dates": "14 квітня 2025 - 31 грудня 2026",
+    "title": "Допомагайте військовим після поранень і травм проходити ВЛК разом із фондом «Доступ»",
+    "url": "https://platforma.volunteer.country/event/volonterstvo-na-vlk-fond-dostup",
+    "org": "Благодійний фонд «Доступ»",
+    "dates": "2 листопада 2026",
     "place": "Київ",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/9558/cf3b7ba6592dc01754f8532b1b1748448c14a944.jpg"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10858/74fb7953dba6dd4e927fd11a0ea03d7345eda8cd.jpg"
    }
   ],
   "onlain-volonterstvo": [
    {
-    "title": "Ставайте проєктним менеджером(-кою) разом з ГО \"М'яка Сила\"",
-    "url": "https://platforma.volunteer.country/event/prijednuisia-do-komandi-go-miaka-sila-u-roli-projektnogo-menedzera",
-    "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "4 лютого 2026 - 31 грудня 2026",
+    "title": "Долучайтеся до команди БФ «Незабутні» у ролі веброзробника/-ці для підтримки сайту",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-bf-nezabutni-iak-vebrozrobnik-cia-dlia-pidtrimki-saitu",
+    "org": "БО \"БФ \"Незабутні\"",
+    "dates": "15 травня 2026 - 31 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10240/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10474/2d51b73b719c042065fe0bcf1d55b193b4946fcc.png"
    },
    {
-    "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
-    "url": "https://platforma.volunteer.country/event/social-media-manager",
-    "org": "European Action for Ukraine",
-    "dates": "1 січня 2026 - 31 грудня 2026",
+    "title": "Долучайтеся до команди фонду цивільно-військової ефективності «Рій»",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-fondu-civilno-viiskovoyi-efektivnosti-rii",
+    "org": "Рій - фонд цивільно-військової ефективності",
+    "dates": "9 грудня 2026 - 9 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10171/372447983fcbfb52428517e41ae3a8cafcb49149.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10947/87f9e2c49ed4313134fe29098d977991b7ecd3f4.png"
    },
    {
-    "title": "Долучайтеся до команди SPARK",
-    "url": "https://platforma.volunteer.country/event/komanda-spark-sukaje-pidsilennia",
-    "org": "ГО \"Молодіжна Організація СПАРК\"",
-    "dates": "1 квітня 2026 - 31 грудня 2026",
+    "title": "Приєднуйтеся до відділу стипендії для талановитої молоді Фонду Солідарності з Україною",
+    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-viddilu-stipendiyi-dlia-talanovitoyi-molodi-fondu-solidarnosti-z-ukrayinoiu",
+    "org": "Фонд Солідарності з Україною",
+    "dates": "6 липня 2026 - 10 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10373/e27a1ac541e728b83c586a84008bec0050ebc443.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10611/cd62e98513d4a19bcfdf45a3c91f5faebf5cf9bb.png"
    }
   ],
   "socialne-volonterstvo": [
    {
-    "title": "Долучайтеся до ГО \"М'яка сила\" у ролі контент-менеджера(-ки)",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-go-miaka-sila-u-roli-kontent-menedzera-ki",
-    "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "2 лютого 2026 - 31 грудня 2026",
+    "title": "Допомагайте роздавати їжу бідним і бездомним на вулиці з рухом \"Молодь за мир\"",
+    "url": "https://platforma.volunteer.country/event/sukajemo-pomicnikiv-shhobi-rozdavati-yizu-bidnim-i-bezdomnim-na",
+    "org": "Молодь за мир",
+    "dates": "23 квітня 2025",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9583/0c3918cc1a9b70ba561793d42a3880ce74023f58.jpg"
+   },
+   {
+    "title": "Долучайтеся до команди БФ «Незабутні» у ролі веброзробника/-ці для підтримки сайту",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-bf-nezabutni-iak-vebrozrobnik-cia-dlia-pidtrimki-saitu",
+    "org": "БО \"БФ \"Незабутні\"",
+    "dates": "15 травня 2026 - 31 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10228/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10474/2d51b73b719c042065fe0bcf1d55b193b4946fcc.png"
    },
    {
-    "title": "Донорство крові у Хотині",
-    "url": "https://platforma.volunteer.country/event/donorstvo-krovi-u-khotyni",
-    "org": "Хотинська багатопрофільна лікарня",
-    "dates": "3 червня 2024 - 30 грудня 2026",
-    "place": "Хотин",
-    "image": "https://platforma.volunteer.country/storage/organizations/4802848ba62ae55ed092d3ea9885fb1af92d0bc3.png"
-   },
-   {
-    "title": "Ставайте волонтером(-кою) для проведення гуртків в сільському клубі",
-    "url": "https://platforma.volunteer.country/event/volonteri-dlia-provedennia-gurtkiv-v-silskomu-klubi-mikolayivska-oblast",
-    "org": "Михайлівський сільський клуб",
-    "dates": "10 січня 2026 - 31 грудня 2026",
-    "place": "Миколаїв",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10164/c02f2ede2bf59bfade013622d09dd5f6d60e90ab.png"
+    "title": "Допомагайте військовим після поранень і травм проходити ВЛК разом із фондом «Доступ»",
+    "url": "https://platforma.volunteer.country/event/volonterstvo-na-vlk-fond-dostup",
+    "org": "Благодійний фонд «Доступ»",
+    "dates": "2 листопада 2026",
+    "place": "Київ",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10858/74fb7953dba6dd4e927fd11a0ea03d7345eda8cd.jpg"
    }
   ],
   "vidbudova": [
@@ -133,39 +133,31 @@
   ],
   "osvita-ta-nauka": [
    {
-    "title": "Приєднуйтеся до ГО \"М'яка Сила\" у ролі бізнес-тренера(-ки)",
-    "url": "https://platforma.volunteer.country/event/prijednuites-do-go-miaka-sila-u-roli-biznes-trenerki",
-    "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "4 лютого 2026 - 31 грудня 2026",
+    "title": "Долучайтеся до команди волонтерів/-ок Фонду Солідарності з Україною",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-volonteriv-ok-fondu-solidarnosti-z-ukrayinoiu45",
+    "org": "Фонд Солідарності з Україною",
+    "dates": "13 червня 2026 - 10 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10239/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10566/1436300655b0138e46188ac698a08a64cca04710.jpg"
    },
    {
-    "title": "Долучайтеся до команди SPARK",
-    "url": "https://platforma.volunteer.country/event/komanda-spark-sukaje-pidsilennia",
-    "org": "ГО \"Молодіжна Організація СПАРК\"",
-    "dates": "1 квітня 2026 - 31 грудня 2026",
+    "title": "Долучайтеся до команди проєкту CSF на позицію інженера/-ки-механіка",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-projektu-csf-na-poziciiu-inzenera-mexanika",
+    "org": "Clear Skies Foundation",
+    "dates": "2 жовтня 2026 - 20 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10373/e27a1ac541e728b83c586a84008bec0050ebc443.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10805/0222e5973356a8a95719a3ad02685740e166420d.png"
    },
    {
-    "title": "Ставайте волонтером(-кою) для проведення гуртків в сільському клубі",
-    "url": "https://platforma.volunteer.country/event/volonteri-dlia-provedennia-gurtkiv-v-silskomu-klubi-mikolayivska-oblast",
-    "org": "Михайлівський сільський клуб",
-    "dates": "10 січня 2026 - 31 грудня 2026",
-    "place": "Миколаїв",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10164/c02f2ede2bf59bfade013622d09dd5f6d60e90ab.png"
+    "title": "Ставайте SMM-фахівцем/-инею для громадської ініціативи Life Above All",
+    "url": "https://platforma.volunteer.country/event/stavai-smm-faxivcem-ineiu-dlia-gromadskoyi-iniciativi-life-above-all",
+    "org": "Life Above All",
+    "dates": "3 грудня 2026 - 24 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10937/17cdc82f93fe3ead2f49ddf86325ae33a60af679.png"
    }
   ],
   "sportivne-volonterstvo": [
-   {
-    "title": "Долучайтеся до автоволонтерства у «Домі дружби» разом зі «Спільнотою святого Егідія»",
-    "url": "https://platforma.volunteer.country/event/sukajemo-vodiyiv-ta-vantaznikiv-dlia-dopomogi-v-domi-druzbi",
-    "org": "Молодь за мир",
-    "dates": "27 лютого 2026 - 27 лютого 2027",
-    "place": "Декілька міст",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10285/becdec540b8bc9f36993caebaa2b3d231d3a7527.JPG"
-   },
    {
     "title": "Ставайте волонтером/-кою в Лісовій Поляні",
     "url": "https://platforma.volunteer.country/event/volonterstvo-v-lisovii-poliani",
@@ -181,68 +173,76 @@
     "dates": "2 березня 2026 - 2 березня 2027",
     "place": "Декілька міст",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10301/becdec540b8bc9f36993caebaa2b3d231d3a7527.JPG"
+   },
+   {
+    "title": "Приєднуйтеся до команди тренерів/-ок для проведення онлайн-занять для людей 55+",
+    "url": "https://platforma.volunteer.country/event/prijednuisia-do-komendi-trenerivvikladaciv-dlia-provedennia-onlain-zaniat-dlia-liudei-55",
+    "org": "Життєлюб",
+    "dates": "14 вересня 2026 - 20 грудня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10772/65458aae0daefc8da53e153e6a41c1773a23ee05.jpg"
    }
   ],
   "psixologicna-dopomoga": [
    {
-    "title": "Ставайте волонтером/-кою на Різдво 2026",
-    "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-na-rizdvo-2026-stvorit-sviato-dlia-tix-xto-naibilse-cekaje-na-teplo",
+    "title": "Допомагайте роздавати їжу бідним і бездомним на вулиці з рухом \"Молодь за мир\"",
+    "url": "https://platforma.volunteer.country/event/sukajemo-pomicnikiv-shhobi-rozdavati-yizu-bidnim-i-bezdomnim-na",
     "org": "Молодь за мир",
-    "dates": "10 грудня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10946/c34b97f41648e8f86c4a3183dc34d5e78992ac5a.jpg"
+    "dates": "23 квітня 2025",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9583/0c3918cc1a9b70ba561793d42a3880ce74023f58.jpg"
    },
    {
-    "title": "Долучайтеся до ГО \"М’яка сила\" у ролі психолога(-ині)",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-go-miaka-sila-u-roli-psixologa-ini",
-    "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "2 лютого 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10230/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+    "title": "Ставайте волонтером/-кою в Лісовій Поляні",
+    "url": "https://platforma.volunteer.country/event/volonterstvo-v-lisovii-poliani",
+    "org": "Реабілітаційний центр",
+    "dates": "3 листопада 2026 - 31 січня 2027",
+    "place": "Одеса",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10860/8f24588c9152b778f351a909c70a617bcf5e0c61.png"
    },
    {
-    "title": "Приєднуйтеся до команди Українського Червоного Хреста м.Добропілля",
-    "url": "https://platforma.volunteer.country/event/sukajemo-molod-do-komandi-ukrayinskogo-cervonogo-xresta-mdobropillia",
-    "org": "ГО \"Добропільська МО ТЧХУ\"",
-    "dates": "18 листопада 2026 - 31 грудня 2026",
+    "title": "Допомагайте створювати платформу «Бувало», що об'єднує людей",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-buvalo-stvoriui-platformu-shho-objednuje-liudei",
+    "org": "Buvalo",
+    "dates": "23 листопада 2026 - 31 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10896/4c3700e7c6e0b1aa1d04403d0f54990dd16accca.jpg"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10918/edfe5680295d143e77b8cc430f0f34732fa1f0f3.jpg"
    }
   ],
   "kultura-ta-mistectvo": [
    {
-    "title": "Долучайтеся до волонтерства у освітньо-реабілітаційному проєкті для дітей, що постраждали від війни",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-volonterstva-u-osvitnyo-reabilitaciinomu-projekti-dlia-ditei-shho-postrazdali-vid-viini",
-    "org": "Громадська організація \"Севен Філдс\"",
-    "dates": "7 вересня 2026 - 11 червня 2027",
-    "place": "Семиполки",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10742/51decfd40b813a3f8ecf0be58d8c0b1ecd6d3df4.png"
+    "title": "Долучайтеся до команди ГО «Жінки творять» у ролі графічного дизайнера/-ки",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-go-zinki-tvoriat-u-roli-volontera-ki-graficnogo-dizainera-ki",
+    "org": "Громадська організація Жінки творять",
+    "dates": "8 грудня 2026 - 30 березня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10944/b374c24003d5793e5f1b288a976a0045f7a354a0.webp"
    },
    {
-    "title": "Долучайтеся до медіакоманди проєкту UPGRADE",
-    "url": "https://platforma.volunteer.country/event/volonterstvo-v-mediakomandi-upgrade-smm-dizain-ta-stvorennia-kontentu",
-    "org": "UPGRADE",
-    "dates": "1 вересня 2026 - 31 травня 2027",
+    "title": "Ставайте SMM-фахівцем/-инею для громадської ініціативи Life Above All",
+    "url": "https://platforma.volunteer.country/event/stavai-smm-faxivcem-ineiu-dlia-gromadskoyi-iniciativi-life-above-all",
+    "org": "Life Above All",
+    "dates": "3 грудня 2026 - 24 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10938/4cb1293c88fde1774e908f3f3c22e20cacc5c5d8.jpg"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10937/17cdc82f93fe3ead2f49ddf86325ae33a60af679.png"
    },
    {
-    "title": "Ставайте волонтером/-кою на Різдво 2026",
-    "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-na-rizdvo-2026-stvorit-sviato-dlia-tix-xto-naibilse-cekaje-na-teplo",
-    "org": "Молодь за мир",
-    "dates": "10 грудня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10946/c34b97f41648e8f86c4a3183dc34d5e78992ac5a.jpg"
+    "title": "Ставайте волонтером/-кою в Лісовій Поляні",
+    "url": "https://platforma.volunteer.country/event/volonterstvo-v-lisovii-poliani",
+    "org": "Реабілітаційний центр",
+    "dates": "3 листопада 2026 - 31 січня 2027",
+    "place": "Одеса",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10860/8f24588c9152b778f351a909c70a617bcf5e0c61.png"
    }
   ],
   "ekologiia": [
    {
-    "title": "Допомагайте ініціативі «Life Above All» розвивати соцмережі",
-    "url": "https://platforma.volunteer.country/event/dolucaisia-do-komandi-life-above-all-u-roli-smm-specialista-ki-montazera-ki-dizainera-ki",
+    "title": "Ставайте SMM-фахівцем/-инею для громадської ініціативи Life Above All",
+    "url": "https://platforma.volunteer.country/event/stavai-smm-faxivcem-ineiu-dlia-gromadskoyi-iniciativi-life-above-all",
     "org": "Life Above All",
-    "dates": "17 серпня 2026 - 31 грудня 2026",
+    "dates": "3 грудня 2026 - 24 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10691/dd7d2cb586e52efbb9d715bcb9fa2de3f8fb5fbc.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10937/17cdc82f93fe3ead2f49ddf86325ae33a60af679.png"
    },
    {
     "title": "Долучайтеся до команди ГО «Тарілка»",
@@ -253,23 +253,15 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10651/2b04feda119a5818b6ab3839ff4b059beec3caaa.png"
    },
    {
-    "title": "Долучайтеся до команди Life Above All у ролі відеокреатора/-ки",
-    "url": "https://platforma.volunteer.country/event/stavai-videokreatorom-koiu-u-komandi-life-above-all",
+    "title": "Ставайте відеомонтажером/-кою у команді Life Above All",
+    "url": "https://platforma.volunteer.country/event/stavai-videomontazerom-koiu-u-komandi-life-above-all",
     "org": "Life Above All",
-    "dates": "28 вересня 2026 - 31 грудня 2026",
+    "dates": "28 серпня 2026 - 31 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10795/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10794/a71e304b7d67f92ab38b13f5479111191b29ad47.png"
    }
   ],
   "zoozaxist": [
-   {
-    "title": "Допомагайте ініціативі «Life Above All» розвивати соцмережі",
-    "url": "https://platforma.volunteer.country/event/dolucaisia-do-komandi-life-above-all-u-roli-smm-specialista-ki-montazera-ki-dizainera-ki",
-    "org": "Life Above All",
-    "dates": "17 серпня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10691/dd7d2cb586e52efbb9d715bcb9fa2de3f8fb5fbc.png"
-   },
    {
     "title": "Ставайте волонтером/-кою у благодійній програмі «Тварини поруч»",
     "url": "https://platforma.volunteer.country/event/stan-volonterom-blagodiinoyi-programi-tvarini-poruc",
@@ -277,6 +269,14 @@
     "dates": "16 жовтня 2026 - 16 січня 2027",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10831/84e074554161873b1889d5715bd2a11b8a0b830f.jpg"
+   },
+   {
+    "title": "Долучайтеся до програми «До своїх» від Life Above All у ролі куратора/-ки",
+    "url": "https://platforma.volunteer.country/event/sukajemo-volonter-ok-kurator-ok-do-komandi-do-svoyix",
+    "org": "Life Above All",
+    "dates": "14 грудня 2026 - 20 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10968/a3f3568ae7d1d5f11174e02510257df8ca8c46b9.jpg"
    },
    {
     "title": "Долучайтеся до програми «До своїх» у ролі SMM-фахівця/-чині",
@@ -289,47 +289,31 @@
   ],
   "perekladi-ta-zurnalistika": [
    {
-    "title": "Приєднуйтеся до команди BlaBla_English_UA у ролі PR-менеджера(-ки)",
-    "url": "https://platforma.volunteer.country/event/pr-menedzer-u-volontersku-komandu-blabla-english-ua",
-    "org": "BlaBla_English_UA",
-    "dates": "1 грудня 2025 - 31 грудня 2026",
+    "title": "Долучайтеся до «Highlight Books» у ролі редактора/-ки дитячих казок підтримки",
+    "url": "https://platforma.volunteer.country/event/sukajemo-redaktora-ku-ditiacix-kazok-pidtrimki-u-volontersku-organizaciiu-highlight-books",
+    "org": "Highlight Books",
+    "dates": "29 листопада 2026 - 30 листопада 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10050/17ff6ccae9d2b4e6bf1b5fd73f659c56a3fb4797.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10932/08a9c569dabe9f27670eb630539c9a508730d962.PNG"
    },
    {
-    "title": "Доєднуйтеся до проєкту «Молодіжний голос громад» у ролі журналіста/-ки",
-    "url": "https://platforma.volunteer.country/event/dojednuitesia-do-projektu-molodiznii-golos-gromad-u-roli-zurnalista-ki",
-    "org": "ГО МОЛОДІЖНИЙ ГОЛОС ГРОМАД",
-    "dates": "4 червня 2026 - 31 грудня 2026",
+    "title": "Долучайтесь до команди \"Revollut\" у ролі журналіста(-ки)",
+    "url": "https://platforma.volunteer.country/event/dolucaites-do-komandi-u-roli-zurnalista",
+    "org": "Музичний онлайн журнал \"Revollut\"",
+    "dates": "4 серпня 2025 - 8 серпня 2028",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10528/3dd5d239e538fa253036b38b2b3e067df71b7f1f.jpg"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9833/8c33dfaeb097a925cada52e538fc751fe4364dd9.jpg"
    },
    {
-    "title": "Будуйте стратегію медіа-впливу разом з ГО «М'яка сила»",
-    "url": "https://platforma.volunteer.country/event/buduite-strategiiu-media-vplivu-razom-z-go-miaka-sila",
-    "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "2 лютого 2026 - 31 грудня 2026",
+    "title": "Долучайтесь до команди \"Revollut\" у ролі дизайнера(-ки)",
+    "url": "https://platforma.volunteer.country/event/dolucaites-do-komandi-u-roli-dizainera",
+    "org": "Музичний онлайн журнал \"Revollut\"",
+    "dates": "4 серпня 2025 - 8 серпня 2028",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10227/49ff926ce28792cebe1c2ea238f6c59fb3f7d513.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9834/8c33dfaeb097a925cada52e538fc751fe4364dd9.jpg"
    }
   ],
   "miznarodne-volonterstvo": [
-   {
-    "title": "Долучайтеся до команди European Action for Ukraine у ролі SMM менеджера(-ки)",
-    "url": "https://platforma.volunteer.country/event/social-media-manager",
-    "org": "European Action for Ukraine",
-    "dates": "1 січня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10171/372447983fcbfb52428517e41ae3a8cafcb49149.png"
-   },
-   {
-    "title": "Ставайте волонтером/-кою у WeSpeakEnglish",
-    "url": "https://platforma.volunteer.country/event/stan-volonteromvolonterkoiu-wespeakenglish",
-    "org": "WeSpeakEnglish",
-    "dates": "11 вересня 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10761/e55c70c6cadd95cc73350bbce07f5a75c9b8aa07.png"
-   },
    {
     "title": "Долучайтеся до LifU у ролі помічника/-ці SMM або директора/-ки з розвитку",
     "url": "https://platforma.volunteer.country/event/volonterstvo-v-lifu-pomicnik-smm-ta-direktor-z-rozvitku",
@@ -337,17 +321,25 @@
     "dates": "25 грудня 2026 - 28 лютого 2027",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10983/af91511438983c7c12fb2aa89662ce2a54a1861b.png"
+   },
+   {
+    "title": "Приєднуйтеся до Health Heroes у ролі фахівця-медика",
+    "url": "https://platforma.volunteer.country/event/dolucaisia-do-health-heroes-u-roli-faxivcia-medika",
+    "org": "Health Heroes",
+    "dates": "1 березня 2026 - 1 березня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10321/9dca36c064a7ec2f562caf79d7c549d4eed3f793.jpg"
+   },
+   {
+    "title": "Долучайтеся до команди ініціативи «Подорожуємо українською мовою»",
+    "url": "https://platforma.volunteer.country/event/iniciativa-podorozujemo-ukrayinskoiu-movoiu",
+    "org": "Українська Волонтерська Служба",
+    "dates": "15 квітня 2026 - 12 вересня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10372/067417ba9e7e3f571de8ad2ea5e96a2845ec1b84.jpg"
    }
   ],
   "donorstvo-krovi": [
-   {
-    "title": "Донорство крові у Хотині",
-    "url": "https://platforma.volunteer.country/event/donorstvo-krovi-u-khotyni",
-    "org": "Хотинська багатопрофільна лікарня",
-    "dates": "3 червня 2024 - 30 грудня 2026",
-    "place": "Хотин",
-    "image": "https://platforma.volunteer.country/storage/organizations/4802848ba62ae55ed092d3ea9885fb1af92d0bc3.png"
-   },
    {
     "title": "Долучайтеся до команди волонтерів/-ок Фонду Солідарності з Україною",
     "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-volonteriv-ok-fondu-solidarnosti-z-ukrayinoiu45",
@@ -363,25 +355,17 @@
     "dates": "25 лютого 2026 - 25 лютого 2027",
     "place": "Декілька міст",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10284/c516f9399c258f81721a671dd32cf898fa7d88c0.jpeg"
+   },
+   {
+    "title": "Долучайтесь до команди Health Heroes у ролі офлайн чи онлайн волонтера(-ки)",
+    "url": "https://platforma.volunteer.country/event/health-heroes",
+    "org": "Health Heroes",
+    "dates": "1 березня 2026 - 1 березня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10222/9cfbf97012e6a8ef491def3b5653a4d4a2efa7f3.webp"
    }
   ],
   "pravozaxist": [
-   {
-    "title": "Керуйте регіональною командою Офісу розвитку учнівського самоврядування",
-    "url": "https://platforma.volunteer.country/event/kerivnikcia-regionalnoyi-komandi-ofisu-rozvitku-ucnivskogo-samovriaduvannia",
-    "org": "Агенція з розвитку та сталості демократії",
-    "dates": "4 травня 2026 - 30 листопада 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10445/30be74964b4dbc1dcc769d70492c738018f61ade.png"
-   },
-   {
-    "title": "Ставайте юристом/-кою разом з «М'яка сила»",
-    "url": "https://platforma.volunteer.country/event/stavaite-iuristom-koiu-razom-z-miaka-sila",
-    "org": "Громадська організація \"М'яка Сила\"",
-    "dates": "2 лютого 2026 - 31 грудня 2026",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10226/9686b8a5166bfef0a7549e2e56d3325fb1d7c3f7.png"
-   },
    {
     "title": "Ставайте волонтером/-кою для національної правозахисної конференції «Право на свободу»",
     "url": "https://platforma.volunteer.country/event/nabir-komandi-volonteriv-dlia-nacionalnoyi-pravozaxisnoyi-konferenciyi-pravo-na-svobodu",
@@ -389,6 +373,14 @@
     "dates": "12 січня 2027 - 12 січня 2027",
     "place": "12 січня 2027 - 12 січня 2027",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10979/cb8018f4aa71ec665c30c332eb2888a590306eff.jpg"
+   },
+   {
+    "title": "Допомагайте в «Домі турботи» людям, що постраждали від війни",
+    "url": "https://platforma.volunteer.country/event/dopomagaite-v-domi-turboti-liudiam-shho-postrazdali-vid-viini",
+    "org": "Спільнота святого Егідія",
+    "dates": "12 вересня 2022 - 31 грудня 2027",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10437/d40811385b207f36e57b1380c991fd999d7bf51e.jpg"
    }
   ]
  }
