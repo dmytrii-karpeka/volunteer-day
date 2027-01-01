@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:30Z",
+ "updated": "2027-01-01T07:07Z",
  "types": {
   "dopomoga-zaxisnikam": [
    {
@@ -29,38 +29,12 @@
   ],
   "reguliarne-volonterstvo": [
    {
-    "title": "Долучайтеся до команди БФ «Незабутні» у ролі веброзробника/-ці для підтримки сайту",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-bf-nezabutni-iak-vebrozrobnik-cia-dlia-pidtrimki-saitu",
-    "org": "БО \"БФ \"Незабутні\"",
-    "dates": "15 травня 2026 - 31 січня 2027",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10474/2d51b73b719c042065fe0bcf1d55b193b4946fcc.png"
-   },
-   {
-    "title": "Допомагайте роздавати їжу бідним і бездомним на вулиці з рухом \"Молодь за мир\"",
-    "url": "https://platforma.volunteer.country/event/sukajemo-pomicnikiv-shhobi-rozdavati-yizu-bidnim-i-bezdomnim-na",
-    "org": "Молодь за мир",
-    "dates": "23 квітня 2025",
-    "place": "Декілька міст",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/9583/0c3918cc1a9b70ba561793d42a3880ce74023f58.jpg"
-   },
-   {
     "title": "Допомагайте військовим після поранень і травм проходити ВЛК разом із фондом «Доступ»",
     "url": "https://platforma.volunteer.country/event/volonterstvo-na-vlk-fond-dostup",
     "org": "Благодійний фонд «Доступ»",
     "dates": "2 листопада 2026",
     "place": "Київ",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10858/74fb7953dba6dd4e927fd11a0ea03d7345eda8cd.jpg"
-   }
-  ],
-  "onlain-volonterstvo": [
-   {
-    "title": "Долучайтеся до команди БФ «Незабутні» у ролі веброзробника/-ці для підтримки сайту",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-bf-nezabutni-iak-vebrozrobnik-cia-dlia-pidtrimki-saitu",
-    "org": "БО \"БФ \"Незабутні\"",
-    "dates": "15 травня 2026 - 31 січня 2027",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10474/2d51b73b719c042065fe0bcf1d55b193b4946fcc.png"
    },
    {
     "title": "Долучайтеся до команди фонду цивільно-військової ефективності «Рій»",
@@ -71,31 +45,41 @@
     "image": "https://platforma.volunteer.country/storage/organizationevent/10947/87f9e2c49ed4313134fe29098d977991b7ecd3f4.png"
    },
    {
-    "title": "Приєднуйтеся до відділу стипендії для талановитої молоді Фонду Солідарності з Україною",
-    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-viddilu-stipendiyi-dlia-talanovitoyi-molodi-fondu-solidarnosti-z-ukrayinoiu",
+    "title": "Ставайте рекрутером/-кою у Фонді Солідарності з Україною",
+    "url": "https://platforma.volunteer.country/event/rekruter-ka-do-fondu-solidarnosti-z-ukrayinoiu",
     "org": "Фонд Солідарності з Україною",
-    "dates": "6 липня 2026 - 10 січня 2027",
+    "dates": "9 серпня 2026 - 10 січня 2027",
     "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10611/cd62e98513d4a19bcfdf45a3c91f5faebf5cf9bb.png"
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10667/a4d2515aba90388ab4414e56c0130ea347c4a4c5.png"
+   }
+  ],
+  "onlain-volonterstvo": [
+   {
+    "title": "Долучайтеся до команди фонду цивільно-військової ефективності «Рій»",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-fondu-civilno-viiskovoyi-efektivnosti-rii",
+    "org": "Рій - фонд цивільно-військової ефективності",
+    "dates": "9 грудня 2026 - 9 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10947/87f9e2c49ed4313134fe29098d977991b7ecd3f4.png"
+   },
+   {
+    "title": "Долучайтеся до команди волонтерів/-ок Фонду Солідарності з Україною",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-volonteriv-ok-fondu-solidarnosti-z-ukrayinoiu45",
+    "org": "Фонд Солідарності з Україною",
+    "dates": "13 червня 2026 - 10 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10566/1436300655b0138e46188ac698a08a64cca04710.jpg"
+   },
+   {
+    "title": "Приєднуйтеся до команди проєкту CollabWorks",
+    "url": "https://platforma.volunteer.country/event/collabworksobjednuisiastvoriui-maibutnje",
+    "org": "CollabWorks:Обʼєднай ідеї,створюй майбутнє",
+    "dates": "15 січня 2025 - 15 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/9319/f8c047a6b1733438f51a15e3f99cc078f0b2bbd5.jpeg"
    }
   ],
   "socialne-volonterstvo": [
-   {
-    "title": "Допомагайте роздавати їжу бідним і бездомним на вулиці з рухом \"Молодь за мир\"",
-    "url": "https://platforma.volunteer.country/event/sukajemo-pomicnikiv-shhobi-rozdavati-yizu-bidnim-i-bezdomnim-na",
-    "org": "Молодь за мир",
-    "dates": "23 квітня 2025",
-    "place": "Декілька міст",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/9583/0c3918cc1a9b70ba561793d42a3880ce74023f58.jpg"
-   },
-   {
-    "title": "Долучайтеся до команди БФ «Незабутні» у ролі веброзробника/-ці для підтримки сайту",
-    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-bf-nezabutni-iak-vebrozrobnik-cia-dlia-pidtrimki-saitu",
-    "org": "БО \"БФ \"Незабутні\"",
-    "dates": "15 травня 2026 - 31 січня 2027",
-    "place": "Онлайн",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/10474/2d51b73b719c042065fe0bcf1d55b193b4946fcc.png"
-   },
    {
     "title": "Допомагайте військовим після поранень і травм проходити ВЛК разом із фондом «Доступ»",
     "url": "https://platforma.volunteer.country/event/volonterstvo-na-vlk-fond-dostup",
@@ -103,6 +87,22 @@
     "dates": "2 листопада 2026",
     "place": "Київ",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10858/74fb7953dba6dd4e927fd11a0ea03d7345eda8cd.jpg"
+   },
+   {
+    "title": "Приєднуйтеся до відділу стипендії для талановитої молоді Фонду Солідарності з Україною",
+    "url": "https://platforma.volunteer.country/event/prijednuitesia-do-viddilu-stipendiyi-dlia-talanovitoyi-molodi-fondu-solidarnosti-z-ukrayinoiu",
+    "org": "Фонд Солідарності з Україною",
+    "dates": "6 липня 2026 - 10 січня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10611/cd62e98513d4a19bcfdf45a3c91f5faebf5cf9bb.png"
+   },
+   {
+    "title": "Долучайтеся до команди ГО «Жінки творять» у ролі графічного дизайнера/-ки",
+    "url": "https://platforma.volunteer.country/event/dolucaitesia-do-komandi-go-zinki-tvoriat-u-roli-volontera-ki-graficnogo-dizainera-ki",
+    "org": "Громадська організація Жінки творять",
+    "dates": "8 грудня 2026 - 30 березня 2027",
+    "place": "Онлайн",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10944/b374c24003d5793e5f1b288a976a0045f7a354a0.webp"
    }
   ],
   "vidbudova": [
@@ -185,14 +185,6 @@
   ],
   "psixologicna-dopomoga": [
    {
-    "title": "Допомагайте роздавати їжу бідним і бездомним на вулиці з рухом \"Молодь за мир\"",
-    "url": "https://platforma.volunteer.country/event/sukajemo-pomicnikiv-shhobi-rozdavati-yizu-bidnim-i-bezdomnim-na",
-    "org": "Молодь за мир",
-    "dates": "23 квітня 2025",
-    "place": "Декілька міст",
-    "image": "https://platforma.volunteer.country/storage/organizationevent/9583/0c3918cc1a9b70ba561793d42a3880ce74023f58.jpg"
-   },
-   {
     "title": "Ставайте волонтером/-кою в Лісовій Поляні",
     "url": "https://platforma.volunteer.country/event/volonterstvo-v-lisovii-poliani",
     "org": "Реабілітаційний центр",
@@ -207,6 +199,14 @@
     "dates": "23 листопада 2026 - 31 січня 2027",
     "place": "Онлайн",
     "image": "https://platforma.volunteer.country/storage/organizationevent/10918/edfe5680295d143e77b8cc430f0f34732fa1f0f3.jpg"
+   },
+   {
+    "title": "Ставайте волонтером/-кою проєкту #ПеремагаємоРазом від ГО «УМСА»",
+    "url": "https://platforma.volunteer.country/event/stavaite-volonterom-koiu-projektu-peremagajemorazom-vid-go-umsa",
+    "org": "ГО \"Українська Медична Студентська Асоціація\"",
+    "dates": "25 лютого 2026 - 25 лютого 2027",
+    "place": "Декілька міст",
+    "image": "https://platforma.volunteer.country/storage/organizationevent/10284/c516f9399c258f81721a671dd32cf898fa7d88c0.jpeg"
    }
   ],
   "kultura-ta-mistectvo": [
